@@ -14,6 +14,12 @@ Statische Seite aus HTML und CSS, ohne Build-Schritt.
 1. PDF nach `docs/projekte/` legen, Vorschaubild nach `docs/bilder/`. Dateinamen klein, ohne Leerzeichen und Umlaute.
 2. In `docs/index.html` einen `<article class="project">`-Block kopieren und ausfüllen.
 
+## 3D-Modell austauschen
+
+1. Baugruppe in Onshape als binäre STL exportieren (Einheit Millimeter).
+2. `node werkzeuge/stl-zu-js.mjs "PFAD/DATEI.stl" schnalle` ausführen. Das Skript listet die gefundenen Teile auf.
+3. Bei geänderten Teilen `data-farben` und `data-wege` in `docs/index.html` in derselben Reihenfolge anpassen.
+
 ## Vor dem Veröffentlichen
 
 - In `docs/index.html` darf kein `class="todo"` mehr vorkommen.

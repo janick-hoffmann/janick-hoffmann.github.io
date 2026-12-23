@@ -95,6 +95,30 @@ nav a:hover { text-decoration: underline; }
   background-repeat: no-repeat;
 }
 
+/* Foto statt Dokumentvorschau */
+.preview.photo { aspect-ratio: auto; padding: 0; align-self: start; }
+.photo img { height: auto; box-shadow: none; }
+
+.gallery { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px 16px; margin-top: 8px; color: var(--muted); font-size: 0.9375rem; line-height: 1.45; }
+.gallery img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; margin-bottom: 10px; }
+
+/* 3D-Modell */
+[hidden] { display: none !important; }
+.modell { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 24px clamp(24px, 4vw, 56px); align-items: center; margin-top: 24px; }
+.modell h4 { font-size: 1.1875rem; line-height: 1.35; }
+.buehne { background: var(--tint); }
+.modell-ansicht { aspect-ratio: 4 / 3; }
+.modell-ansicht canvas { display: block; width: 100%; height: 100%; cursor: grab; touch-action: pan-y; }
+.modell-ansicht canvas:active { cursor: grabbing; }
+.modell-ansicht canvas:focus-visible { outline-offset: -3px; }
+.bedienung { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding: 0 16px 16px; font-size: 0.9375rem; }
+.bedienung button { min-height: 44px; padding: 0 16px; border: 1px solid var(--link); border-radius: 4px; background: none; color: var(--link); font: inherit; font-weight: 500; cursor: pointer; }
+.bedienung button:hover { background: var(--link); color: var(--bg); }
+.bedienung label { margin-left: auto; }
+.bedienung input { width: 160px; height: 44px; margin: 0; accent-color: var(--link); cursor: pointer; }
+.versionen { grid-column: 1 / -1; display: grid; grid-template-columns: 1.126fr 1.194fr 1.814fr; gap: 24px 16px; color: var(--muted); font-size: 0.9375rem; line-height: 1.45; }
+.versionen img { width: 100%; height: auto; margin-bottom: 10px; }
+
 .links { display: flex; flex-wrap: wrap; gap: 8px 24px; font-weight: 500; }
 
 dl { display: grid; gap: 14px; align-content: start; font-size: 0.9375rem; line-height: 1.45; }
@@ -120,7 +144,7 @@ footer ul { display: flex; flex-wrap: wrap; gap: 8px 32px; margin-top: 28px; }
   .project { grid-template-columns: 220px minmax(0, 1fr); }
   .project dl { grid-column: 2; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); }
   .preview { padding: 20px 32px 0; align-self: start; }
-  .cv { grid-template-columns: minmax(0, 1fr); }
+  .cv, .modell { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media (max-width: 600px) {
@@ -128,6 +152,11 @@ footer ul { display: flex; flex-wrap: wrap; gap: 8px 32px; margin-top: 28px; }
   .project dl { grid-column: 1; }
   .preview { aspect-ratio: 16 / 10; padding: 24px 22% 0; }
   .cv li { grid-template-columns: minmax(0, 1fr); }
+  .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .versionen { grid-template-columns: 1.126fr 1.194fr; }
+  .versionen li:last-child { grid-column: 1 / -1; }
+  .bedienung label { margin-left: 0; }
+  .bedienung input { flex: 1; }
 }
 
 @media (prefers-reduced-motion: reduce) {

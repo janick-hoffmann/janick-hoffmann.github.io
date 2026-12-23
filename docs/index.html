@@ -46,23 +46,57 @@
     -->
 
     <article class="project">
-      <div class="preview"><span class="sheet"></span></div>
+      <div class="preview photo"><img src="bilder/babytrage-vorne.webp" width="700" height="810" alt="Prototyp der Babytrage von vorne getragen: helles Leinen mit aufgenähtem blauem Stern"></div>
       <div class="text">
-        <h3><span class="todo">Titel des ersten Projekts</span></h3>
-        <p><span class="todo">Worum ging es, was hast du gemacht, was kam heraus? Zwei bis drei Sätze.</span></p>
-        <p class="links"><span class="todo">PDF öffnen</span></p>
+        <h3>Modulare Babytrage</h3>
+        <p>Es gibt keine Babytrage, die jeder Person passt. Das zeigten zwölf Interviews mit Hebammen, Eltern und Trageexpert:innen. Unsere Antwort ist ein Tragesystem mit austauschbaren Schultergurten, damit sich mehrere Personen eine Trage teilen können.</p>
+        <p>In vier Sprints entstanden ein genähter Prototyp mit zwei Gurtformen, Komforttests, eine Risikoanalyse und eine eigens entwickelte Schnalle.</p>
+        <p class="links"><a href="projekte/babytrage-praesentation.pdf">Präsentation öffnen (PDF, 6,5 MB)</a></p>
       </div>
       <dl>
-        <div><dt>Modul</dt><dd><span class="todo">Name des Moduls</span></dd></div>
-        <div><dt>Zeitraum</dt><dd><span class="todo">Semester</span></dd></div>
-        <div><dt>Art</dt><dd><span class="todo">Hausarbeit, Gruppenprojekt …</span></dd></div>
+        <div><dt>Module</dt><dd>Gerätedesign und Ergonomie, Usability und User Experience</dd></div>
+        <div><dt>Zeitraum</dt><dd>4. Semester</dd></div>
+        <div><dt>Art</dt><dd>Gruppenprojekt</dd></div>
+        <div><dt>Mein Anteil</dt><dd>Konstruktion der Schnalle, Anforderungen und Testing, dazu Mitarbeit in allen Phasen</dd></div>
       </dl>
+      <ul class="gallery">
+        <li><img src="bilder/babytrage-anpassen.webp" width="640" height="800" loading="lazy" alt="Gelbe Stoffstücke werden an Schulter und Bauch einer Person angehalten">Schnittmuster direkt am Körper angepasst</li>
+        <li><img src="bilder/babytrage-gurte.webp" width="640" height="800" loading="lazy" alt="Ein schmaler weißer und ein breiter blauer Schultergurt nebeneinander">Zwei Gurtformen: Rucksackgurt und breiter Gurt</li>
+        <li><img src="bilder/babytrage-seite.webp" width="560" height="700" loading="lazy" alt="Babytrage von der Seite, gefüllt mit zwei Packsäcken">Trageprobe mit Packsäcken statt Baby</li>
+        <li><img src="bilder/babytrage-ruecken.webp" width="640" height="800" loading="lazy" alt="Rückenansicht: die beiden unterschiedlichen Gurte kreuzen sich">Beide Gurtformen im direkten Vergleich</li>
+      </ul>
+
+      <section class="modell">
+        <div class="buehne">
+          <!-- Farben und Wege gelten der Reihe nach für: Gehäuse, Zunge, Stift, Platte -->
+          <div class="modell-ansicht" data-modell="schnalle" data-farben="#7dbab6,#f29a6b,#ffffff,#2f8083" data-wege="-16,0,13,21">
+            <img src="bilder/schnalle-modell.webp" width="690" height="517" loading="lazy" alt="3D-Modell der Schnalle, in vier Teile zerlegt">
+          </div>
+          <div class="bedienung" hidden>
+            <button type="button" data-kipp="40">Rückseite</button>
+            <button type="button" data-kipp="-62" data-zerlegen="0">Sichtfenster</button>
+            <label for="schnalle-zerlegen">Zerlegen</label>
+            <input type="range" id="schnalle-zerlegen" min="0" max="100" value="100" autocomplete="off">
+          </div>
+        </div>
+        <div class="text">
+          <h4>Mein Schwerpunkt: die Schnalle</h4>
+          <p>Eine nicht geschlossene Schnalle gehörte zu den größten Risiken in unserer Analyse. Deshalb zeigt diese hier an, ob sie zu ist: Der weiße Stift erscheint erst im Sichtfenster, wenn sie eingerastet ist.</p>
+          <p>Konstruiert habe ich sie in Onshape. Im 3D-Druck entstanden drei Versionen.</p>
+          <p hidden>Zum Drehen seitlich am Modell ziehen.</p>
+        </div>
+        <ul class="versionen">
+          <li><img src="bilder/schnalle-version-1.webp" width="820" height="728" loading="lazy" alt="Weiße gedruckte Schnalle, zusammengesteckt">Version 1</li>
+          <li><img src="bilder/schnalle-version-2.webp" width="820" height="687" loading="lazy" alt="Einzelteile der zweiten, dunklen Schnalle">Version 2</li>
+          <li><img src="bilder/schnalle-version-3.webp" width="818" height="451" loading="lazy" alt="Geschlossene Schnalle, im Sichtfenster ist der weiße Stift zu sehen">Version 3, geschlossen</li>
+        </ul>
+      </section>
     </article>
 
     <article class="project">
       <div class="preview"><span class="sheet"></span></div>
       <div class="text">
-        <h3><span class="todo">Titel des zweiten Projekts</span></h3>
+        <h3><span class="todo">Titel des nächsten Projekts</span></h3>
         <p><span class="todo">Worum ging es, was hast du gemacht, was kam heraus? Zwei bis drei Sätze.</span></p>
         <p class="links"><span class="todo">PDF öffnen</span> <span class="todo">Code ansehen</span></p>
       </div>
@@ -144,5 +178,7 @@
   </div>
 </footer>
 
+<script src="modelle/schnalle.js" defer></script>
+<script src="modelle/ansicht.js" defer></script>
 </body>
 </html>
