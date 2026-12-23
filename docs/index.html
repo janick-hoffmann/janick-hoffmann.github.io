@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Janick Hoffmann</title>
+  <meta name="description" content="Uniprojekte, Lebenslauf und Kontakt von Janick Hoffmann.">
+  <meta property="og:title" content="Janick Hoffmann">
+  <meta property="og:description" content="Uniprojekte, Lebenslauf und Kontakt.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--
+  Platzhalter sind mit class="todo" markiert und auf der Seite orange hinterlegt.
+  Vor dem Veröffentlichen darf davon nichts mehr übrig sein.
+-->
+
+<a class="skip" href="#projekte">Zum Inhalt springen</a>
+
+<header class="field">
+  <div class="wrap">
+    <nav aria-label="Hauptnavigation">
+      <a href="#projekte">Projekte</a>
+      <a href="#lebenslauf">Lebenslauf</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <div class="intro">
+      <h1>Janick Hoffmann</h1>
+      <p><span class="todo">Ein bis zwei Sätze zu dir: was du studierst, wo, und was dich daran interessiert.</span></p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="projekte" class="wrap">
+    <h2>Projekte</h2>
+
+    <!--
+      Ein Projekt = ein <article>. Zum Hinzufügen einen Block kopieren.
+      Vorschaubild: <img src="bilder/NAME.png" alt="Titelseite von …"> statt <span class="sheet"></span>
+      Dateien:      docs/projekte/ (nur kleingeschrieben, ohne Leerzeichen und Umlaute)
+    -->
+
+    <article class="project">
+      <div class="preview"><span class="sheet"></span></div>
+      <div class="text">
+        <h3><span class="todo">Titel des ersten Projekts</span></h3>
+        <p><span class="todo">Worum ging es, was hast du gemacht, was kam heraus? Zwei bis drei Sätze.</span></p>
+        <p class="links"><span class="todo">PDF öffnen</span></p>
+      </div>
+      <dl>
+        <div><dt>Modul</dt><dd><span class="todo">Name des Moduls</span></dd></div>
+        <div><dt>Zeitraum</dt><dd><span class="todo">Semester</span></dd></div>
+        <div><dt>Art</dt><dd><span class="todo">Hausarbeit, Gruppenprojekt …</span></dd></div>
+      </dl>
+    </article>
+
+    <article class="project">
+      <div class="preview"><span class="sheet"></span></div>
+      <div class="text">
+        <h3><span class="todo">Titel des zweiten Projekts</span></h3>
+        <p><span class="todo">Worum ging es, was hast du gemacht, was kam heraus? Zwei bis drei Sätze.</span></p>
+        <p class="links"><span class="todo">PDF öffnen</span> <span class="todo">Code ansehen</span></p>
+      </div>
+      <dl>
+        <div><dt>Modul</dt><dd><span class="todo">Name des Moduls</span></dd></div>
+        <div><dt>Zeitraum</dt><dd><span class="todo">Semester</span></dd></div>
+        <div><dt>Art</dt><dd><span class="todo">Hausarbeit, Gruppenprojekt …</span></dd></div>
+      </dl>
+    </article>
+  </section>
+
+  <section id="lebenslauf" class="tint">
+    <div class="wrap">
+      <div class="head">
+        <h2>Lebenslauf</h2>
+        <p class="links"><span class="todo">Als PDF herunterladen</span></p>
+      </div>
+
+      <div class="cv">
+        <h3>Ausbildung</h3>
+        <ol>
+          <li>
+            <p class="when"><span class="todo">seit MM/JJJJ</span></p>
+            <div>
+              <h4><span class="todo">Studiengang und Abschluss</span></h4>
+              <p><span class="todo">Hochschule, Ort. Schwerpunkte, Thema der Abschlussarbeit</span></p>
+            </div>
+          </li>
+          <li>
+            <p class="when"><span class="todo">MM/JJJJ – MM/JJJJ</span></p>
+            <div>
+              <h4><span class="todo">Schulabschluss</span></h4>
+              <p><span class="todo">Schule, Ort</span></p>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+      <div class="cv">
+        <h3>Erfahrung</h3>
+        <ol>
+          <li>
+            <p class="when"><span class="todo">MM/JJJJ – MM/JJJJ</span></p>
+            <div>
+              <h4><span class="todo">Position</span></h4>
+              <p><span class="todo">Unternehmen, Ort. Was du dort gemacht hast</span></p>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+      <div class="cv">
+        <h3>Kenntnisse</h3>
+        <ol>
+          <li>
+            <p class="when">Fachlich</p>
+            <div><p><span class="todo">Methoden, Programme, Programmiersprachen</span></p></div>
+          </li>
+          <li>
+            <p class="when">Sprachen</p>
+            <div><p><span class="todo">Sprache und Niveau</span></p></div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="kontakt" class="field">
+  <div class="wrap">
+    <h2>Kontakt</h2>
+    <!-- Fertig sieht das so aus: <a class="mail" href="mailto:ADRESSE">ADRESSE</a> -->
+    <p class="mail"><span class="todo">E-Mail-Adresse</span></p>
+    <ul>
+      <li><span class="todo">LinkedIn</span></li>
+      <li><span class="todo">GitHub</span></li>
+      <li><span class="todo">Ort</span></li>
+    </ul>
+  </div>
+</footer>
+
+</body>
+</html>

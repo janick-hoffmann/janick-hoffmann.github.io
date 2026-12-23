@@ -1,0 +1,24 @@
+# Persönliche Website
+
+Statische Seite aus HTML und CSS, ohne Build-Schritt.
+
+- `docs/`: die Website. Nur dieser Ordner wird veröffentlicht.
+- `material/`: Rohdateien, lokal und per `.gitignore` ausgeschlossen (existiert nur auf dem eigenen Rechner).
+
+## Ansehen
+
+`docs/index.html` im Browser öffnen.
+
+## Projekt hinzufügen
+
+1. PDF nach `docs/projekte/` legen, Vorschaubild nach `docs/bilder/`. Dateinamen klein, ohne Leerzeichen und Umlaute.
+2. In `docs/index.html` einen `<article class="project">`-Block kopieren und ausfüllen.
+
+## Vor dem Veröffentlichen
+
+- In `docs/index.html` darf kein `class="todo"` mehr vorkommen.
+- PDFs auf Matrikelnummer, Adresse, Unterschrift und Namen anderer Personen prüfen.
+
+## Farben ändern
+
+Alle Farben stehen oben in `docs/style.css` unter `:root`.
