@@ -116,8 +116,10 @@ nav a:hover { text-decoration: underline; }
 .bedienung button:hover { background: var(--link); color: var(--bg); }
 .bedienung label { margin-left: auto; }
 .bedienung input { width: 160px; height: 44px; margin: 0; accent-color: var(--link); cursor: pointer; }
-.versionen { grid-column: 1 / -1; display: grid; grid-template-columns: 1.126fr 1.194fr 1.814fr; gap: 24px 16px; color: var(--muted); font-size: 0.9375rem; line-height: 1.45; }
-.versionen img { width: 100%; height: auto; margin-bottom: 10px; }
+.versionen, .medien { grid-column: 1 / -1; display: grid; gap: 24px 16px; color: var(--muted); font-size: 0.9375rem; line-height: 1.45; }
+.versionen { grid-template-columns: 1.126fr 1.194fr 1.814fr; }
+.medien { grid-template-columns: 1.484fr 1.277fr 1.767fr; }
+.versionen img, .medien :is(img, video) { display: block; width: 100%; height: auto; margin-bottom: 10px; }
 
 .links { display: flex; flex-wrap: wrap; gap: 8px 24px; font-weight: 500; }
 
@@ -156,7 +158,8 @@ footer ul { display: flex; flex-wrap: wrap; gap: 8px 32px; margin-top: 28px; }
   .cv li { grid-template-columns: minmax(0, 1fr); }
   .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .versionen { grid-template-columns: 1.126fr 1.194fr; }
-  .versionen li:last-child { grid-column: 1 / -1; }
+  .medien { grid-template-columns: 1.484fr 1.277fr; }
+  :is(.versionen, .medien) li:last-child { grid-column: 1 / -1; }
   .bedienung label { margin-left: 0; }
   .bedienung input { flex: 1; }
 }
