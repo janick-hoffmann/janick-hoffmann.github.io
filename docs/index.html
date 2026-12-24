@@ -96,6 +96,29 @@
     </article>
 
     <article class="project">
+      <div class="preview photo"><img src="bilder/einsamkeit-app.webp" width="840" height="630" loading="lazy" alt="Drei Bildschirme der App: Benachrichtigungen, Startseite und Profil"></div>
+      <div class="text">
+        <h3>App gegen Einsamkeit im Studium</h3>
+        <p>Viele fühlen sich gerade am Anfang des Studiums einsam. Unsere App-Idee beginnt mit kleinen, persönlichen Aufgaben und führt nach und nach zu Treffen in kleinen Gruppen. Auch die Beratungsstelle ist direkt erreichbar.</p>
+        <p>Grundlage waren eine Stakeholder-Analyse und Interviews mit Studierenden. Entstanden ist ein Prototyp mit React, der sich im Browser durchklicken lässt. Einen Server dahinter gibt es nicht, alle Inhalte sind Beispiele.</p>
+        <p class="links"><a href="https://janick-hoffmann.github.io/DigitalPublicHealth/">Prototyp ausprobieren (Englisch)</a></p>
+      </div>
+      <dl>
+        <div><dt>Modul</dt><dd>Digital Public Health</dd></div>
+        <div><dt>Zeitraum</dt><dd>5. Semester</dd></div>
+        <div><dt>Auslandssemester</dt><dd>University of Eastern Finland, Kuopio</dd></div>
+        <div><dt>Art</dt><dd>Projekt zu dritt</dd></div>
+        <div><dt>Mein Anteil</dt><dd>Programmierung des Prototyps</dd></div>
+      </dl>
+      <ul class="gallery">
+        <li><img src="bilder/einsamkeit-start.webp" width="640" height="800" loading="lazy" alt="Startseite mit Begrüßung, Erinnerung und Vorschlägen für Aktivitäten">Startseite mit Vorschlägen</li>
+        <li><img src="bilder/einsamkeit-erinnerungen.webp" width="640" height="800" loading="lazy" alt="Liste mit Erinnerungen, die sich als erledigt markieren lassen">Kleine Anstöße für den Alltag</li>
+        <li><img src="bilder/einsamkeit-treffen.webp" width="640" height="800" loading="lazy" alt="Formular für ein eigenes Treffen mit Name, Beschreibung, Datum und Ort">Eigene Treffen anlegen</li>
+        <li><img src="bilder/einsamkeit-beratung.webp" width="640" height="800" loading="lazy" alt="Seite der Beratungsstelle mit anonymem Nachrichtenfeld">Anonym an die Beratung schreiben</li>
+      </ul>
+    </article>
+
+    <article class="project">
       <div class="preview photo"><img src="bilder/binge-journal-liste.webp" width="840" height="630" loading="lazy" alt="Binge Journal mit Filmpostern in den Listen Watchlist und Already Watched"></div>
       <div class="text">
         <h3>Binge Journal</h3>
@@ -222,6 +245,40 @@
       </dl>
     </article>
 
+    <article class="project">
+      <div class="preview photo"><img src="bilder/pumpe-skizze.webp" width="840" height="630" loading="lazy" alt="Handskizze der Pumpe in zwei Ansichten mit Beschriftungen für Stützrolle, Welle, Pumprolle, Schlauch und Anschraublasche"></div>
+      <div class="text">
+        <h3>Peristaltikpumpe</h3>
+        <p>Eine Schlauchpumpe, von der Handskizze bis zur fertigen Baugruppe in Autodesk Inventor. Rollen drücken einen Schlauch zusammen und schieben so die Flüssigkeit weiter, ohne dass sie die Mechanik berührt.</p>
+        <p>Am Anfang stand die Berechnung: Für 5,5 Liter pro Minute muss sich die Scheibe rund 19,5-mal pro Minute drehen. Im Rückblick ist die Pumpe etwas überdimensioniert, vor allem die Welle. Viel gelernt habe ich über Lagerung und Momentübertragung.</p>
+      </div>
+      <dl>
+        <div><dt>Modul</dt><dd>Konstruktion und CAD</dd></div>
+        <div><dt>Zeitraum</dt><dd>1. Semester</dd></div>
+        <div><dt>Art</dt><dd>Abschlussprojekt, Einzelarbeit</dd></div>
+        <div><dt>Maße</dt><dd>45 × 40 × 15 cm</dd></div>
+      </dl>
+
+      <section class="modell">
+        <div class="buehne">
+          <!-- Reihenfolge: Gehäuse, Wellenlager, Welle, Drehscheibe, Pumprollen, Stützrollen, Deckel, Deckelschrauben -->
+          <div class="modell-ansicht" data-modell="pumpe" data-farben="#7dbab6,#ffffff,#2f8083,#b9dcd9,#f29a6b,#ffffff,#2f8083,#ffffff" data-wege="-150,-80,-35,0,35,35,135,180" data-dreh="-150" data-kipp="24" data-zoom="0.93">
+            <img src="bilder/modell-pumpe.webp" width="800" height="600" loading="lazy" alt="3D-Modell der Pumpe, in ihre Baugruppen zerlegt">
+          </div>
+          <div class="bedienung" hidden>
+            <label for="pumpe-zerlegen">Zerlegen</label>
+            <input type="range" id="pumpe-zerlegen" min="0" max="100" value="100" autocomplete="off">
+          </div>
+        </div>
+        <div class="text">
+          <h4>79 Teile, eine Baugruppe</h4>
+          <p>Gehäuse, Deckel, Drehscheibe, Welle und Rollen habe ich selbst konstruiert. Dazu kommen Normteile wie Kugellager, Schrauben und Sicherungsringe.</p>
+          <p>Vier Pumprollen (orange) drücken den Schlauch zusammen, die vier taillierten Stützrollen dazwischen halten ihn in der Mitte.</p>
+          <p hidden>Zum Drehen seitlich am Modell ziehen.</p>
+        </div>
+      </section>
+    </article>
+
     <!-- Vorlage für das nächste Projekt:
     <article class="project">
       <div class="preview"><span class="sheet"></span></div>
@@ -279,8 +336,8 @@
       <div class="buehne"><div class="modell-ansicht" data-modell="schluesselhaenger" data-farben="#7dbab6,#f29a6b,#f29a6b,#f29a6b" data-wege="0,0,0,0" data-dreh="-22" data-kipp="-24" data-zoom="0.98"><img src="bilder/modell-schluesselhaenger.webp" width="800" height="800" loading="lazy" alt="3D-Modell der Wandplatte mit Bergrelief und drei Klemmkeilen"></div></div>
       <div class="text">
         <h3>Schlüsselhänger im Bergmuster</h3>
-        <p>Eine kleine Platte für die Wand, die Schlüssel in einem Bergrelief verschwinden lässt.</p>
-        <p>Die Schlüssel werden von unten in einen der drei Spalte geschoben. Dort klemmt sie ein loser Keil, im Modell orange.</p>
+        <p>Eine kleine Platte für die Wand mit Platz für drei Schlüssel, gestaltet als Bergrelief.</p>
+        <p>Jeder Schlüssel hängt mit einem Band an einem Keil, im Modell orange. Den Keil legt man von oben in eine der Öffnungen. Weil sie nach unten enger wird, verkeilt er sich dort von selbst.</p>
       </div>
       <dl>
         <div><dt>Konstruktion</dt><dd>Onshape, vier Teile</dd></div>

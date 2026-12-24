@@ -10,13 +10,14 @@
 
   const VERTEX = `#version 300 es
     in vec3 ort; in vec3 normale;
-    uniform mat3 drehung; uniform vec2 zoom; uniform float weg, abstand;
+    uniform mat3 drehung; uniform vec2 zoom; uniform float weg, abstand; uniform bool linie;
     out vec3 n;
     void main() {
       vec3 p = drehung * (ort + vec3(0, 0, weg));
       n = drehung * normale;
       float t = abstand - p.z;
       gl_Position = vec4(p.xy * zoom, 3.2143 * t - 2.9033 * abstand, t); // Tiefe von 0,69 bis 1,31 × Abstand
+      if (linie) gl_Position.z -= 0.002 * t; // Kanten knapp vor die Flächen setzen
     }`;
   const FRAGMENT = `#version 300 es
     precision highp float;
@@ -94,7 +95,7 @@
       return { flaechen: puffer(dreiecke), kanten: puffer(linien), farbe: rgb(farben[k]), weg: wege[k] };
     });
 
-    gl.enable(gl.DEPTH_TEST); gl.enable(gl.POLYGON_OFFSET_FILL); gl.polygonOffset(1, 1);
+    gl.enable(gl.DEPTH_TEST);
 
     const regler = feld.parentElement.querySelector('input[type=range]');
     const ist = { dreh: Number(feld.dataset.dreh ?? -35), kipp: Number(feld.dataset.kipp ?? 14), auf: regler ? regler.value / 100 : 0 }, soll = { ...ist };
