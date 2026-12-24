@@ -64,7 +64,10 @@ nav a:hover { text-decoration: underline; }
 .intro p { max-width: 34em; margin-top: 28px; font-size: clamp(1.125rem, 1.6vw, 1.375rem); line-height: 1.5; }
 
 /* Projekte */
-#projekte, #fotos, .tint > .wrap, footer > .wrap { padding-block: clamp(56px, 8vw, 104px); }
+#projekte, #konstruktionen, #fotos, .tint > .wrap, footer > .wrap { padding-block: clamp(56px, 8vw, 104px); }
+#konstruktionen { padding-top: 0; }
+.vorspann { max-width: 38em; margin-bottom: clamp(28px, 4vw, 48px); }
+#konstruktionen h2 { margin-bottom: 20px; }
 #projekte h2, #fotos h2 { margin-bottom: clamp(28px, 4vw, 48px); }
 
 .project {
@@ -123,8 +126,12 @@ nav a:hover { text-decoration: underline; }
 .medien.zwei { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .versionen img, .medien :is(img, video) { display: block; width: 100%; height: auto; margin-bottom: 10px; }
 
+/* Breite linke Spalte für 3D-Modelle und das Spiel */
+.project.breit { grid-template-columns: 400px minmax(0, 1fr) 220px; }
+.breit .buehne { align-self: start; }
+.breit .modell-ansicht { aspect-ratio: 1; }
+
 /* Eingebettetes Spiel: quadratisches Feld plus Zeile für den Punktestand */
-.project.spiel { grid-template-columns: 400px minmax(0, 1fr) 220px; }
 .spielfeld { container-type: inline-size; align-self: start; background: var(--tint); }
 .spielfeld iframe { display: block; width: 100%; height: calc(100cqw + 44px); border: 0; color-scheme: light dark; }
 
@@ -167,14 +174,14 @@ footer ul { display: flex; flex-wrap: wrap; gap: 8px 32px; margin-top: 28px; }
 
 @media (max-width: 960px) {
   .project { grid-template-columns: 220px minmax(0, 1fr); }
-  .project.spiel { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .project dl { grid-column: 2; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); }
+  .project.breit { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .project dl { grid-column: 2; grid-template-columns: repeat(auto-fit, minmax(124px, 1fr)); }
   .preview { padding: 20px 32px 0; align-self: start; }
   .cv, .modell { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media (max-width: 600px) {
-  .project, .project.spiel { grid-template-columns: minmax(0, 1fr); }
+  .project, .project.breit { grid-template-columns: minmax(0, 1fr); }
   .project dl { grid-column: 1; }
   .preview { aspect-ratio: 16 / 10; padding: 24px 22% 0; }
   .cv li { grid-template-columns: minmax(0, 1fr); }

@@ -1,9 +1,10 @@
 // Wandelt eine binäre STL-Datei in eine kleine JS-Datei für docs/modelle/ansicht.js um.
-// Aufruf: node werkzeuge/stl-zu-js.mjs "material/…/Assembly 1.stl" schnalle
+// Aufruf: node werkzeuge/stl-zu-js.mjs "material/…/Assembly 1.stl" schnalle [y]
+// Mit "y" am Ende steht die y-Achse aus Onshape im Viewer senkrecht, sonst die z-Achse.
 import { readFileSync, writeFileSync } from 'node:fs';
 
-const [quelle, name] = process.argv.slice(2);
-if (!quelle || !/^[a-z0-9-]+$/.test(name ?? '')) throw new Error('Aufruf: node stl-zu-js.mjs DATEI.stl name');
+const [quelle, name, oben] = process.argv.slice(2);
+if (!quelle || !/^[a-z0-9-]+$/.test(name ?? '')) throw new Error('Aufruf: node stl-zu-js.mjs DATEI.stl name [y]');
 const b = readFileSync(quelle);
 const n = b.length > 84 ? b.readUInt32LE(80) : 0;
 if (!n || b.length !== 84 + 50 * n) throw new Error('Keine binäre STL-Datei. In Onshape beim Export "Binary" wählen.');
@@ -13,6 +14,7 @@ const punkte = [], index = new Map(), dreiecke = [];
 for (let t = 0; t < n; t++) {
   const d = [0, 1, 2].map(e => {
     const p = [0, 1, 2].map(k => Math.round(b.readFloatLE(84 + 50 * t + 12 + 12 * e + 4 * k) * 100));
+    if (oben === 'y') p.push(-p.pop(), p.splice(1, 1)[0]); // (x, y, z) wird zu (x, -z, y)
     const s = p.join();
     if (!index.has(s)) { index.set(s, punkte.length); punkte.push(p); }
     return index.get(s);

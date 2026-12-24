@@ -2,6 +2,8 @@
 // Erwartet: <div class="modell-ansicht" data-modell="NAME" data-farben="#rrggbb,…" data-wege="mm,…">
 //   data-farben und data-wege gelten der Reihe nach für die Teile aus NAME.js,
 //   data-wege ist die Strecke, um die sich ein Teil beim Zerlegen nach oben bewegt.
+//   data-dreh und data-kipp (Grad) legen optional den Blickwinkel beim Start fest, data-zoom die Größe.
+// NAME.js wird erst geladen, wenn die Ansicht in die Nähe des Bildschirms kommt.
 // Ohne WebGL bleibt das Standbild im Container stehen.
 (() => {
   const KNICK = Math.cos(35 * Math.PI / 180); // ab diesem Winkel gilt eine Kante als scharf
@@ -95,7 +97,7 @@
     gl.enable(gl.DEPTH_TEST); gl.enable(gl.POLYGON_OFFSET_FILL); gl.polygonOffset(1, 1);
 
     const regler = feld.parentElement.querySelector('input[type=range]');
-    const ist = { dreh: -35, kipp: 14, auf: regler ? regler.value / 100 : 0 }, soll = { ...ist };
+    const ist = { dreh: Number(feld.dataset.dreh ?? -35), kipp: Number(feld.dataset.kipp ?? 14), auf: regler ? regler.value / 100 : 0 }, soll = { ...ist };
     const ruhig = matchMedia('(prefers-reduced-motion: reduce)');
     let bestellt = false;
 
@@ -109,7 +111,7 @@
       }
       const a = ist.dreh * Math.PI / 180, e = (ist.kipp - 90) * Math.PI / 180;
       const [ca, sa, ce, se] = [Math.cos(a), Math.sin(a), Math.cos(e), Math.sin(e)];
-      const { width: b, height: h } = leinwand, abstand = radius * 4.5, f = abstand / radius / 0.95;
+      const { width: b, height: h } = leinwand, abstand = radius * 4.5, f = abstand / radius / 0.95 * (feld.dataset.zoom ?? 1);
       gl.viewport(0, 0, b, h);
       gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
       gl.uniformMatrix3fv(U.drehung, false, [ca, sa * ce, sa * se, -sa, ca * ce, ca * se, 0, -se, ce]);
@@ -152,7 +154,7 @@
     leinwand.setAttribute('role', 'img');
     leinwand.setAttribute('aria-label', `${feld.querySelector('img')?.alt ?? '3D-Modell'}. Mit den Pfeiltasten drehen.`);
     feld.replaceChildren(leinwand);
-    for (const el of feld.closest('.modell').querySelectorAll('[hidden]')) el.hidden = false;
+    for (const el of feld.closest('section').querySelectorAll('[hidden]')) el.hidden = false;
 
     const groesse = new ResizeObserver(() => {
       const d = Math.min(devicePixelRatio || 1, 2);
@@ -162,5 +164,15 @@
     groesse.observe(leinwand);
   }
 
-  document.querySelectorAll('.modell-ansicht').forEach(starten);
+  const naehe = new IntersectionObserver(treffer => {
+    for (const { isIntersecting, target } of treffer) {
+      if (!isIntersecting) continue;
+      naehe.unobserve(target);
+      const skript = document.createElement('script');
+      skript.src = `modelle/${target.dataset.modell}.js`;
+      skript.onload = () => starten(target);
+      document.head.append(skript);
+    }
+  }, { rootMargin: '800px' });
+  document.querySelectorAll('.modell-ansicht').forEach(feld => naehe.observe(feld));
 })();

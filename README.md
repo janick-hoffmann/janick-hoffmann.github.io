@@ -14,11 +14,12 @@ Statische Seite aus HTML und CSS, ohne Build-Schritt.
 1. PDF nach `docs/projekte/` legen, Vorschaubild nach `docs/bilder/`. Dateinamen klein, ohne Leerzeichen und Umlaute.
 2. In `docs/index.html` einen `<article class="project">`-Block kopieren und ausfüllen.
 
-## 3D-Modell austauschen
+## 3D-Modell hinzufügen oder austauschen
 
 1. Baugruppe in Onshape als binäre STL exportieren (Einheit Millimeter).
-2. `node werkzeuge/stl-zu-js.mjs "PFAD/DATEI.stl" schnalle` ausführen. Das Skript listet die gefundenen Teile auf.
+2. `node werkzeuge/stl-zu-js.mjs "PFAD/DATEI.stl" schnalle` ausführen. Das Skript listet die gefundenen Teile auf. Steht das Modell auf der Seite, hilft ein `y` am Ende des Befehls.
 3. Bei geänderten Teilen `data-farben` und `data-wege` in `docs/index.html` in derselben Reihenfolge anpassen.
+4. Blickwinkel und Größe beim Start lassen sich mit `data-dreh`, `data-kipp` und `data-zoom` einstellen.
 
 ## Vor dem Veröffentlichen
 
