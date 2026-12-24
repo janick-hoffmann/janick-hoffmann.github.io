@@ -120,7 +120,13 @@ nav a:hover { text-decoration: underline; }
 .versionen { grid-template-columns: 1.126fr 1.194fr 1.814fr; }
 .medien { grid-template-columns: 1.484fr 1.277fr 1.767fr; }
 .medien.paar { grid-template-columns: 1.414fr 1.872fr; }
+.medien.zwei { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .versionen img, .medien :is(img, video) { display: block; width: 100%; height: auto; margin-bottom: 10px; }
+
+/* Eingebettetes Spiel: quadratisches Feld plus Zeile für den Punktestand */
+.project.spiel { grid-template-columns: 400px minmax(0, 1fr) 220px; }
+.spielfeld { container-type: inline-size; align-self: start; background: var(--tint); }
+.spielfeld iframe { display: block; width: 100%; height: calc(100cqw + 44px); border: 0; color-scheme: light dark; }
 
 /* Skizze mit nummerierten Schritten */
 .skizze { display: block; width: 100%; height: auto; fill: var(--link); font: 600 30px "Instrument Sans", system-ui, sans-serif; }
@@ -161,20 +167,21 @@ footer ul { display: flex; flex-wrap: wrap; gap: 8px 32px; margin-top: 28px; }
 
 @media (max-width: 960px) {
   .project { grid-template-columns: 220px minmax(0, 1fr); }
+  .project.spiel { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .project dl { grid-column: 2; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); }
   .preview { padding: 20px 32px 0; align-self: start; }
   .cv, .modell { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media (max-width: 600px) {
-  .project { grid-template-columns: minmax(0, 1fr); }
+  .project, .project.spiel { grid-template-columns: minmax(0, 1fr); }
   .project dl { grid-column: 1; }
   .preview { aspect-ratio: 16 / 10; padding: 24px 22% 0; }
   .cv li { grid-template-columns: minmax(0, 1fr); }
   .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .versionen { grid-template-columns: 1.126fr 1.194fr; }
   .medien { grid-template-columns: 1.484fr 1.277fr; }
-  .medien.paar { grid-template-columns: minmax(0, 1fr); }
+  .medien:is(.paar, .zwei) { grid-template-columns: minmax(0, 1fr); }
   :is(.versionen, .medien) li:last-child { grid-column: 1 / -1; }
   .bedienung label { margin-left: 0; }
   .bedienung input { flex: 1; }

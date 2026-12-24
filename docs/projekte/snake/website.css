@@ -1,0 +1,14 @@
+/* Ergänzung für die Website, das Spiel selbst steckt in index.html und style.css */
+#gameContainer { position: relative; box-sizing: border-box; width: 100%; max-width: 410px; cursor: pointer; }
+#gameCanvas { box-sizing: border-box; width: 100%; height: auto; }
+#overlay::after { content: "(or click / tap here)"; margin-top: 8px; font-size: 0.9rem; }
+
+/* Während des Spiels: Wischen steuert die Schlange statt zu scrollen */
+#gameContainer:has(#overlay[style*="none"]) { touch-action: none; cursor: default; }
+
+/* Eingebettet in die Projektseite */
+.eingebettet { color-scheme: light dark; }
+.eingebettet body { min-height: 0; background: none; }
+.eingebettet h1 { display: none; }
+.eingebettet #gameContainer { max-width: none; border-width: 0; border-radius: 0; box-shadow: none; }
+.eingebettet #info { margin: 10px 0 0; line-height: 24px; font-size: 1.0625rem; color: light-dark(#123c69, #e6efee); }
