@@ -14,6 +14,11 @@ Statische Seite aus HTML und CSS, ohne Build-Schritt.
 1. PDF nach `docs/projekte/` legen, Vorschaubild nach `docs/bilder/`. Dateinamen klein, ohne Leerzeichen und Umlaute.
 2. In `docs/index.html` einen `<article class="project">`-Block kopieren und ausfüllen.
 
+## Foto hinzufügen
+
+1. Zwei WebP-Fassungen nach `docs/bilder/fotos/` legen: `name.webp` (höchstens 720 Pixel hoch) und `name-gross.webp` (längste Seite höchstens 1800 Pixel). Vorher Metadaten wie den Aufnahmeort entfernen.
+2. In `docs/index.html` unter `#fotos` ein `<li>` kopieren und Dateinamen, Größe, `--v` (Breite geteilt durch Höhe) und Beschreibung anpassen.
+
 ## 3D-Modell hinzufügen oder austauschen
 
 1. Baugruppe in Onshape als binäre STL exportieren (Einheit Millimeter).
