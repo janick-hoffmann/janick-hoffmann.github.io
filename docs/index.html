@@ -1,16 +1,17 @@
 <!DOCTYPE html>
+<!-- Automatisch erzeugt, nicht von Hand ändern. Siehe werkzeuge/bauen.mjs -->
 <html lang="de">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Janick Hoffmann</title>
-  <meta name="description" content="Uniprojekte, Lebenslauf und Kontakt von Janick Hoffmann.">
+  <meta name="description" content="Projekte, Lebenslauf und Kontakt von Janick Hoffmann.">
   <meta property="og:title" content="Janick Hoffmann">
-  <meta property="og:description" content="Uniprojekte, Lebenslauf und Kontakt.">
+  <meta property="og:description" content="Projekte, Lebenslauf und Kontakt von Janick Hoffmann.">
   <meta property="og:type" content="website">
   <link rel="canonical" href="https://janick-hoffmann.github.io/">
   <link rel="alternate" hreflang="de" href="https://janick-hoffmann.github.io/">
-  <link rel="alternate" hreflang="en" href="https://janick-hoffmann.github.io/en.html">
+  <link rel="alternate" hreflang="en" href="https://janick-hoffmann.github.io/en/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
@@ -18,25 +19,20 @@
 </head>
 <body>
 
-<!--
-  Platzhalter sind mit class="todo" markiert und auf der Seite orange hinterlegt.
-  Vor dem Veröffentlichen darf davon nichts mehr übrig sein.
--->
-
-<a class="skip" href="#projekte">Zum Inhalt springen</a>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
 
 <header class="field">
   <div class="wrap">
     <div class="leiste">
       <nav aria-label="Hauptnavigation">
-        <a href="#projekte">Projekte</a>
-        <a href="#lebenslauf">Lebenslauf</a>
-        <a href="#fotos">Fotos</a>
+        <a href="index.html" aria-current="page">Projekte</a>
+        <a href="lebenslauf.html">Lebenslauf</a>
+        <a href="fotos.html">Fotos</a>
         <a href="#kontakt">Kontakt</a>
       </nav>
       <div class="wahl">
         <a href="index.html" hreflang="de" lang="de" aria-current="true">Deutsch</a>
-        <a href="en.html" hreflang="en" lang="en">English</a>
+        <a href="en/index.html" hreflang="en" lang="en">English</a>
         <button type="button" id="darstellung" aria-label="Dunkle Darstellung" title="Hell oder dunkel" hidden>
           <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
             <path class="mond" d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/>
@@ -45,450 +41,81 @@
         </button>
       </div>
     </div>
-    <div class="intro">
-      <h1>Janick Hoffmann</h1>
-      <p>Ich studiere Medizin-, Gesundheits- und Sporttechnologie am Management Center Innsbruck. Hier zeige ich Projekte aus dem Studium, eigene Konstruktionen und meinen Lebenslauf.</p>
+    <div class="intro start">
+      <div>
+        <h1>Janick Hoffmann</h1>
+        <p>Ich studiere Medizin-, Gesundheits- und Sporttechnologie am Management Center Innsbruck. Hier zeige ich Projekte aus dem Studium und eigene Konstruktionen.</p>
+      </div>
+      <img src="bilder/portraet.webp" width="480" height="600" alt="Porträt von Janick Hoffmann">
     </div>
   </div>
 </header>
 
-<main>
-  <section id="projekte" class="wrap">
-    <h2>Projekte</h2>
-
-    <!--
-      Ein Projekt = ein <article>. Zum Hinzufügen einen Block kopieren.
-      Vorschaubild: <img src="bilder/NAME.png" alt="Titelseite von …"> statt <span class="sheet"></span>
-      Dateien:      docs/projekte/ (nur kleingeschrieben, ohne Leerzeichen und Umlaute)
-    -->
-
-    <article class="project">
-      <div class="preview photo"><img src="bilder/line-follower-vorne.webp" width="840" height="630" alt="Kleiner runder Roboter von vorne: zwei Ultraschallsensoren wie Augen, obenauf ein Batteriefach"></div>
-      <div class="text">
-        <h3>Line Follower 3000</h3>
-        <p>Ein kleiner Roboter, der einer schwarzen Linie folgt, Hindernisse umfährt und danach von selbst auf die Linie zurückfindet.</p>
-        <p>Grundlage ist das Roboter-Kit AlphaBot2 mit einem Arduino Uno. Fünf Infrarotsensoren an der Unterseite erkennen die Linie, und ein PID-Regler lenkt umso stärker gegen, je weiter der Roboter abdriftet.</p>
-        <p class="links"><a href="projekte/line-follower-praesentation.pdf">Präsentation öffnen (PDF, Englisch, 4,1&nbsp;MB)</a> <a href="https://github.com/janick-hoffmann/janick-hoffmann.github.io/blob/main/docs/projekte/line-follower.ino">Programm ansehen (GitHub)</a></p>
-      </div>
-      <dl>
-        <div><dt>Modul</dt><dd>Robotics</dd></div>
-        <div><dt>Zeitraum</dt><dd>5. Semester</dd></div>
-        <div><dt>Auslandssemester</dt><dd>University of Eastern Finland, Kuopio</dd></div>
-        <div><dt>Art</dt><dd>Projekt zu viert</dd></div>
-        <div><dt>Mein Anteil</dt><dd>Programmierung der Hindernis&shy;umfahrung</dd></div>
-      </dl>
-
-      <section class="modell">
-        <div class="buehne">
-          <svg class="skizze" viewBox="0 0 800 430" role="img" aria-label="Skizze von oben: Der Roboter fährt auf einer Linie auf eine Flasche zu, weicht nach rechts aus, fährt im Bogen um sie herum und kehrt auf die Linie zurück">
-            <defs><g id="lf-roboter"><rect x="-26" y="-78" width="52" height="22" rx="6"/><rect x="-26" y="56" width="52" height="22" rx="6"/><circle class="platte" r="70"/><circle cx="50" cy="-17" r="11"/><circle cx="50" cy="17" r="11"/></g></defs>
-            <path class="linie" d="M0 160H800"/>
-            <path class="weg" d="M195 160 L248 248 L313 312 L400 335 L488 312 L552 248 L600 130 L640 160"/>
-            <circle class="flasche" cx="400" cy="160" r="50"/><circle class="deckel" cx="400" cy="160" r="19"/>
-            <use href="#lf-roboter" transform="translate(195 160) rotate(0)"/>
-            <use href="#lf-roboter" transform="translate(400 335) rotate(0)"/>
-            <use href="#lf-roboter" transform="translate(690 160) rotate(0)"/>
-            <path class="mass" d="M270 98V74H350V98"/><text class="wert" x="310" y="56">unter 8 cm</text>
-            <g class="nr"><circle cx="178" cy="160" r="21"/><text x="178" y="170">1</text></g>
-            <g class="nr"><circle cx="383" cy="335" r="21"/><text x="383" y="345">2</text></g>
-            <g class="nr"><circle cx="571" cy="206" r="21"/><text x="571" y="216">3</text></g>
-            <g class="nr"><circle cx="673" cy="160" r="21"/><text x="673" y="170">4</text></g>
-          </svg>
-        </div>
-        <div class="text">
-          <h4>Mein Schwerpunkt: Hindernisse umfahren</h4>
-          <ol class="schritte">
-            <li>Der Ultraschallsensor meldet dreimal hintereinander weniger als 8 cm Abstand. Der Roboter bremst und dreht nach rechts ab.</li>
-            <li>Er tastet sich um das Hindernis: hindrehen, Abstand messen, passend wieder wegdrehen, ein Stück vorfahren.</li>
-            <li>Das wiederholt er, bis die Infrarotsensoren die Linie sehen. Nach 30 Sekunden ohne Linie bleibt er stehen.</li>
-            <li>Auf der Linie dreht er sich zurück in Fahrtrichtung und folgt ihr weiter.</li>
-          </ol>
-        </div>
-        <ul class="medien paar">
-          <li><img src="bilder/line-follower-hindernis.webp" width="792" height="560" loading="lazy" alt="Roboter mit rotem Licht neben einer roten Trinkflasche, die auf der Linie steht">Rotes Licht: Hindernis erkannt, der Roboter weicht aus</li>
-          <li><img src="bilder/line-follower-start.webp" width="848" height="453" loading="lazy" alt="Roboter mit blauem Licht am Anfang einer aufgemalten Linie">Blaues Licht: kalibriert und bereit zum Start</li>
-        </ul>
-      </section>
-    </article>
-
-    <article class="project">
-      <div class="preview photo"><img src="bilder/einsamkeit-app.webp" width="840" height="630" loading="lazy" alt="Drei Bildschirme der App: Benachrichtigungen, Startseite und Profil"></div>
-      <div class="text">
-        <h3>App gegen Einsamkeit im Studium</h3>
-        <p>Viele fühlen sich gerade am Anfang des Studiums einsam. Unsere App-Idee beginnt mit kleinen, persönlichen Aufgaben und führt nach und nach zu Treffen in kleinen Gruppen. Auch die Beratungsstelle ist direkt erreichbar.</p>
-        <p>Grundlage waren eine Stakeholder-Analyse und Interviews mit Studierenden. Entstanden ist ein Prototyp mit React, der sich im Browser durchklicken lässt. Einen Server dahinter gibt es nicht, alle Inhalte sind Beispiele.</p>
-        <p class="links"><a href="https://janick-hoffmann.github.io/DigitalPublicHealth/">Prototyp ausprobieren (Englisch)</a></p>
-      </div>
-      <dl>
-        <div><dt>Modul</dt><dd>Digital Public Health</dd></div>
-        <div><dt>Zeitraum</dt><dd>5. Semester</dd></div>
-        <div><dt>Auslandssemester</dt><dd>University of Eastern Finland, Kuopio</dd></div>
-        <div><dt>Art</dt><dd>Projekt zu dritt</dd></div>
-        <div><dt>Mein Anteil</dt><dd>Programmierung des Prototyps</dd></div>
-      </dl>
-      <ul class="gallery">
-        <li><img src="bilder/einsamkeit-start.webp" width="640" height="800" loading="lazy" alt="Startseite mit Begrüßung, Erinnerung und Vorschlägen für Aktivitäten">Startseite mit Vorschlägen</li>
-        <li><img src="bilder/einsamkeit-erinnerungen.webp" width="640" height="800" loading="lazy" alt="Liste mit Erinnerungen, die sich als erledigt markieren lassen">Kleine Anstöße für den Alltag</li>
-        <li><img src="bilder/einsamkeit-treffen.webp" width="640" height="800" loading="lazy" alt="Formular für ein eigenes Treffen mit Name, Beschreibung, Datum und Ort">Eigene Treffen anlegen</li>
-        <li><img src="bilder/einsamkeit-beratung.webp" width="640" height="800" loading="lazy" alt="Seite der Beratungsstelle mit anonymem Nachrichtenfeld">Anonym an die Beratung schreiben</li>
-      </ul>
-    </article>
-
-    <article class="project">
-      <div class="preview photo"><img src="bilder/binge-journal-liste.webp" width="840" height="630" loading="lazy" alt="Binge Journal mit Filmpostern in den Listen Watchlist und Already Watched"></div>
-      <div class="text">
-        <h3>Binge Journal</h3>
-        <p>Eine Web-App für alle, die den Überblick über Filme und Serien behalten wollen: Trends stöbern, Titel suchen, Trailer ansehen und merken, was noch kommt und was schon geschaut ist.</p>
-        <p>Umgesetzt ist sie mit React und Bootstrap, die Daten liefert die Filmdatenbank TMDB. Die eigenen Listen bleiben im Browser gespeichert, ein Konto ist nicht nötig.</p>
-        <p class="links"><a href="https://janick-hoffmann.github.io/Binge-Journal/">App ausprobieren (Englisch)</a></p>
-      </div>
-      <dl>
-        <div><dt>Modul</dt><dd>Web Programming 1</dd></div>
-        <div><dt>Zeitraum</dt><dd>5. Semester</dd></div>
-        <div><dt>Auslandssemester</dt><dd>University of Eastern Finland, Kuopio</dd></div>
-        <div><dt>Art</dt><dd>Abschlussprojekt, allein umgesetzt</dd></div>
-      </dl>
-      <ul class="medien zwei">
-        <li><img src="bilder/binge-journal-suche.webp" width="1264" height="860" loading="lazy" alt="Suchergebnisse für Toy Story als Raster aus Filmpostern">Suche über Filme und Serien</li>
-        <li><img src="bilder/binge-journal-detail.webp" width="1264" height="860" loading="lazy" alt="Detailansicht eines Films mit Poster, Beschreibung, Bewertung und Trailer">Details mit Trailer und Merkfunktion</li>
-      </ul>
-    </article>
-
-    <article class="project breit">
-      <div class="spielfeld"><iframe src="projekte/snake/index.html" title="Snake, spielbar" loading="lazy"></iframe></div>
-      <div class="text">
-        <h3>Snake</h3>
-        <p>Der Klassiker, hier direkt spielbar: Ein Klick ins Feld startet, gesteuert wird mit den Pfeiltasten oder am Handy durch Wischen. Alle zwei Punkte wird die Schlange schneller.</p>
-        <p>In der Aufgabe ging es ums Programmieren mit einem KI-Agenten. Er durfte anleiten und kurze Codebeispiele geben, aber keine Dateien ändern. Das Zeichnen des Spielfelds war vorgegeben, die Spiellogik in JavaScript ist so Schritt für Schritt entstanden.</p>
-        <p class="links"><a href="projekte/snake/index.html">Spiel einzeln öffnen</a></p>
-      </div>
-      <dl>
-        <div><dt>Modul</dt><dd>Web Programming 1</dd></div>
-        <div><dt>Zeitraum</dt><dd>5. Semester</dd></div>
-        <div><dt>Auslandssemester</dt><dd>University of Eastern Finland, Kuopio</dd></div>
-        <div><dt>Art</dt><dd>Einzelarbeit</dd></div>
-      </dl>
-    </article>
-
-    <article class="project">
-      <div class="preview photo"><img src="bilder/babytrage-vorne.webp" width="700" height="810" loading="lazy" alt="Prototyp der Babytrage von vorne getragen: helles Leinen mit aufgenähtem blauem Stern"></div>
-      <div class="text">
-        <h3>Modulare Babytrage</h3>
-        <p>Es gibt keine Babytrage, die jeder Person passt. Das zeigten zwölf Interviews mit Hebammen, Eltern und Trageexpert:innen. Unsere Antwort ist ein Tragesystem mit austauschbaren Schultergurten, damit sich mehrere Personen eine Trage teilen können.</p>
-        <p>In vier Sprints entstanden ein genähter Prototyp mit zwei Gurtformen, Komforttests, eine Risikoanalyse und eine eigens entwickelte Schnalle.</p>
-        <p class="links"><a href="projekte/babytrage-praesentation.pdf">Präsentation öffnen (PDF, 6,5&nbsp;MB)</a></p>
-      </div>
-      <dl>
-        <div><dt>Module</dt><dd>Gerätedesign und Ergonomie, Usability und User Experience</dd></div>
-        <div><dt>Zeitraum</dt><dd>4. Semester</dd></div>
-        <div><dt>Art</dt><dd>Gruppenprojekt</dd></div>
-        <div><dt>Mein Anteil</dt><dd>Konstruktion der Schnalle, Anforderungen und Testing, dazu Mitarbeit in allen Phasen</dd></div>
-      </dl>
-      <ul class="gallery">
-        <li><img src="bilder/babytrage-anpassen.webp" width="640" height="800" loading="lazy" alt="Gelbe Stoffstücke werden an Schulter und Bauch einer Person angehalten">Schnittmuster direkt am Körper angepasst</li>
-        <li><img src="bilder/babytrage-gurte.webp" width="640" height="800" loading="lazy" alt="Ein schmaler weißer und ein breiter blauer Schultergurt nebeneinander">Zwei Gurtformen: Rucksackgurt und breiter Gurt</li>
-        <li><img src="bilder/babytrage-seite.webp" width="560" height="700" loading="lazy" alt="Babytrage von der Seite, gefüllt mit zwei Packsäcken">Trageprobe mit Packsäcken statt Baby</li>
-        <li><img src="bilder/babytrage-ruecken.webp" width="640" height="800" loading="lazy" alt="Rückenansicht: die beiden unterschiedlichen Gurte kreuzen sich">Beide Gurtformen im direkten Vergleich</li>
-      </ul>
-
-      <section class="modell">
-        <div class="buehne">
-          <!-- Farben und Wege gelten der Reihe nach für: Gehäuse, Zunge, Stift, Platte -->
-          <div class="modell-ansicht" data-modell="schnalle" data-farben="#7dbab6,#f29a6b,#ffffff,#2f8083" data-wege="-16,0,13,21">
-            <img src="bilder/schnalle-modell.webp" width="690" height="517" loading="lazy" alt="3D-Modell der Schnalle, in vier Teile zerlegt">
-          </div>
-          <div class="bedienung" hidden>
-            <button type="button" data-kipp="40">Rückseite</button>
-            <button type="button" data-kipp="-62" data-zerlegen="0">Sichtfenster</button>
-            <label for="schnalle-zerlegen">Zerlegen</label>
-            <input type="range" id="schnalle-zerlegen" min="0" max="100" value="100" autocomplete="off">
-          </div>
-        </div>
-        <div class="text">
-          <h4>Mein Schwerpunkt: die Schnalle</h4>
-          <p>Eine nicht geschlossene Schnalle gehörte zu den größten Risiken in unserer Analyse. Deshalb zeigt diese hier an, ob sie zu ist: Der weiße Stift erscheint erst im Sichtfenster, wenn sie eingerastet ist.</p>
-          <p>Konstruiert habe ich sie in Onshape. Im 3D-Druck entstanden drei Versionen.</p>
-          <p hidden>Zum Drehen seitlich am Modell ziehen.</p>
-        </div>
-        <ul class="versionen">
-          <li><img src="bilder/schnalle-version-1.webp" width="820" height="728" loading="lazy" alt="Weiße gedruckte Schnalle, zusammengesteckt">Version 1</li>
-          <li><img src="bilder/schnalle-version-2.webp" width="820" height="687" loading="lazy" alt="Einzelteile der zweiten, dunklen Schnalle">Version 2</li>
-          <li><img src="bilder/schnalle-version-3.webp" width="818" height="451" loading="lazy" alt="Geschlossene Schnalle, im Sichtfenster ist der weiße Stift zu sehen">Version 3, geschlossen</li>
-        </ul>
-      </section>
-    </article>
-
-    <article class="project">
-      <div class="preview photo"><img src="bilder/hangboard-vorne.webp" width="840" height="630" loading="lazy" alt="Hangboard aus Holz mit grün leuchtenden LEDs und kleinem Display, daran hängt eine Gewichtsscheibe"></div>
-      <div class="text">
-        <h3>Smartes Hangboard</h3>
-        <p>Ein Trainingsboard fürs Klettern, das mitmisst: Vier Wägezellen erfassen das Gewicht am Board, und LEDs zeigen, welche Griffe an der Reihe sind.</p>
-        <p>Gesteuert wird es von einem ESP32 mit Display und Drehknopf. Das Board zählt Klimmzüge, misst Gewicht und Zeit und führt durch Trainings, die wir in einer eigenen App zusammenstellen und per Bluetooth übertragen.</p>
-        <p>Die größte Hürde war die Mechanik, denn das Drehmoment des Boards belastet die Halterungen der Wägezellen. Beim nächsten Mal würden wir Linearführungen und Metallwinkel einplanen.</p>
-        <p class="links"><a href="projekte/hangboard-praesentation.pdf">Präsentation öffnen (PDF, 2,4&nbsp;MB)</a></p>
-      </div>
-      <dl>
-        <div><dt>Modul</dt><dd>Programmierübung 3</dd></div>
-        <div><dt>Zeitraum</dt><dd>3. Semester</dd></div>
-        <div><dt>Art</dt><dd>Projekt zu dritt</dd></div>
-        <div><dt>Mein Anteil</dt><dd>Vor allem die Messung mit den Wägezellen und die Programmierung des Boards</dd></div>
-      </dl>
-      <ul class="gallery">
-        <li><img src="bilder/hangboard-steckbrett.webp" width="640" height="800" loading="lazy" alt="Steckbrett mit ESP32, Display und Wägezelle vor dem verkabelten Board">Erster Aufbau auf dem Steckbrett</li>
-        <li><img src="bilder/hangboard-steuerung.webp" width="640" height="800" loading="lazy" alt="Gelötete Platine mit ESP32, Drehknopf und Display auf einer Werkbank">Gelötete Steuerung mit ESP32</li>
-        <li><img src="bilder/hangboard-rueckseite.webp" width="640" height="800" loading="lazy" alt="Rückseite des Boards mit Wägezellen, Verstärkern, Lautsprecher und vielen Kabeln">Rückseite mit Wägezellen und Verstärkern</li>
-        <li><img src="bilder/hangboard-bedienung.webp" width="640" height="800" loading="lazy" alt="Display, Schalter und Drehknopf links neben dem Board">Bedienung direkt am Board</li>
-      </ul>
-      <ul class="medien">
-        <li><img src="bilder/hangboard-app.webp" width="1281" height="863" loading="lazy" alt="App mit nummerierten Griffen und Feldern für Wiederholungen, Hängezeit und Pause">Trainings in der App zusammenstellen</li>
-        <li><img src="bilder/hangboard-display.webp" width="900" height="705" loading="lazy" alt="Display mit den Menüpunkten Trainings, Klimmzüge, Gewichtsmessung, Zeitmessung und Einstellungen">Hauptmenü auf dem Display</li>
-        <li><video src="videos/hangboard-leds.mp4" poster="bilder/hangboard-leds.webp" width="848" height="480" controls muted loop playsinline preload="none" aria-label="Im Dunkeln leuchten die LEDs der Griffe nacheinander grün auf"></video>LED-Test im Dunkeln (Video, 13 Sekunden)</li>
-      </ul>
-    </article>
-
-    <article class="project">
-      <div class="preview photo"><img src="bilder/nutrimate-app.webp" width="840" height="630" loading="lazy" alt="Drei App-Entwürfe von NutriMate: Kalorienübersicht, Glukoseverlauf und Chat mit dem KI-Coach"></div>
-      <div class="text">
-        <h3>NutriMate</h3>
-        <p>Geschäftsidee für eine App, die Ernährungswissen in alltagstaugliche Tipps übersetzt. Ein KI-Coach verbindet dafür Daten von Glukosesensoren und Wearables mit kurzen Angaben zum Essen, ganz ohne aufwendiges Kalorienzählen.</p>
-        <p>Der Pitch führt von Problem und Lösung über den Wettbewerb bis zum Finanzplan für drei Jahre.</p>
-        <p class="links"><a href="projekte/nutrimate-pitch.pdf">Pitch öffnen (PDF, Englisch, 3,5&nbsp;MB)</a></p>
-      </div>
-      <dl>
-        <div><dt>Modul</dt><dd>AI Entrepreneurship</dd></div>
-        <div><dt>Zeitraum</dt><dd>3. Semester</dd></div>
-        <div><dt>Art</dt><dd>Projekt zu zweit</dd></div>
-      </dl>
-    </article>
-
-    <article class="project">
-      <div class="preview photo"><img src="bilder/pumpe-skizze.webp" width="840" height="630" loading="lazy" alt="Handskizze der Pumpe in zwei Ansichten mit Beschriftungen für Stützrolle, Welle, Pumprolle, Schlauch und Anschraublasche"></div>
-      <div class="text">
-        <h3>Peristaltikpumpe</h3>
-        <p>Eine Schlauchpumpe, von der Handskizze bis zur fertigen Baugruppe in Autodesk Inventor. Rollen drücken einen Schlauch zusammen und schieben so die Flüssigkeit weiter, ohne dass sie die Mechanik berührt.</p>
-        <p>Am Anfang stand die Berechnung: Für 5,5 Liter pro Minute muss sich die Scheibe rund 19,5-mal pro Minute drehen. Im Rückblick ist die Pumpe etwas überdimensioniert, vor allem die Welle. Viel gelernt habe ich über Lagerung und Momentübertragung.</p>
-      </div>
-      <dl>
-        <div><dt>Modul</dt><dd>Konstruktion und CAD</dd></div>
-        <div><dt>Zeitraum</dt><dd>1. Semester</dd></div>
-        <div><dt>Art</dt><dd>Abschlussprojekt, Einzelarbeit</dd></div>
-        <div><dt>Maße</dt><dd>45 × 40 × 15 cm</dd></div>
-      </dl>
-
-      <section class="modell">
-        <div class="buehne">
-          <!-- Reihenfolge: Gehäuse, Wellenlager, Welle, Drehscheibe, Pumprollen, Stützrollen, Deckel, Deckelschrauben -->
-          <div class="modell-ansicht" data-modell="pumpe" data-farben="#7dbab6,#ffffff,#2f8083,#b9dcd9,#f29a6b,#ffffff,#2f8083,#ffffff" data-wege="-150,-80,-35,0,35,35,135,180" data-dreh="-150" data-kipp="24" data-zoom="0.93">
-            <img src="bilder/modell-pumpe.webp" width="800" height="600" loading="lazy" alt="3D-Modell der Pumpe, in ihre Baugruppen zerlegt">
-          </div>
-          <div class="bedienung" hidden>
-            <label for="pumpe-zerlegen">Zerlegen</label>
-            <input type="range" id="pumpe-zerlegen" min="0" max="100" value="100" autocomplete="off">
-          </div>
-        </div>
-        <div class="text">
-          <h4>79 Teile, eine Baugruppe</h4>
-          <p>Gehäuse, Deckel, Drehscheibe, Welle und Rollen habe ich selbst konstruiert. Dazu kommen Normteile wie Kugellager, Schrauben und Sicherungsringe.</p>
-          <p>Vier Pumprollen (orange) drücken den Schlauch zusammen, die vier taillierten Stützrollen dazwischen halten ihn in der Mitte.</p>
-          <p hidden>Zum Drehen seitlich am Modell ziehen.</p>
-        </div>
-      </section>
-    </article>
-
-    <!-- Vorlage für das nächste Projekt:
-    <article class="project">
-      <div class="preview"><span class="sheet"></span></div>
-      <div class="text">
-        <h3>Titel des nächsten Projekts</h3>
-        <p>Worum ging es, was hast du gemacht, was kam heraus? Zwei bis drei Sätze.</p>
-        <p class="links">PDF öffnen Code ansehen</p>
-      </div>
-      <dl>
-        <div><dt>Modul</dt><dd>Name des Moduls</dd></div>
-        <div><dt>Zeitraum</dt><dd>Semester</dd></div>
-        <div><dt>Art</dt><dd>Hausarbeit, Gruppenprojekt …</dd></div>
-      </dl>
-    </article>
-    -->
-  </section>
-
-  <section id="konstruktionen" class="wrap">
-    <h2>Eigene Konstruktionen</h2>
-    <p class="vorspann">Private Projekte, alle in Onshape entworfen. <span hidden>Die Modelle lassen sich drehen, einfach seitlich ziehen.</span></p>
-
-    <article class="project breit">
-      <div class="buehne"><div class="modell-ansicht" data-modell="ukulelestaender" data-farben="#7dbab6" data-wege="0" data-dreh="150" data-kipp="14" data-zoom="0.88"><img src="bilder/modell-ukulelestaender.webp" width="800" height="800" loading="lazy" alt="3D-Modell des Ukuleleständers"></div></div>
-      <div class="text">
-        <h3>Ukuleleständer</h3>
-        <p>Ein Ständer für meine Ukulele, konstruiert für den 3D-Druck. Hinten stützt ein schmaler Rahmen, vorne halten zwei Haken den Korpus.</p>
-        <p>Die Aussparungen in den Seiten sparen Material.</p>
-      </div>
-      <dl>
-        <div><dt>Konstruktion</dt><dd>Onshape, ein Teil</dd></div>
-        <div><dt>Maße</dt><dd>18 × 17 × 22 cm</dd></div>
-      </dl>
-      <ul class="gallery">
-        <li><img src="bilder/staender-ukulele.webp" width="640" height="800" loading="lazy" alt="Grüne Ukulele steht aufrecht in einem schwarzen Ständer">Im Einsatz</li>
-        <li><img src="bilder/staender-haken.webp" width="640" height="800" loading="lazy" alt="Zwei schwarze Haken halten den Korpus der Ukulele">Zwei Haken halten den Korpus</li>
-        <li><img src="bilder/staender-oben.webp" width="640" height="800" loading="lazy" alt="Leerer schwarzer Ständer von oben auf Holzboden">Der gedruckte Ständer</li>
-        <li><img src="bilder/staender-schrift.webp" width="640" height="800" loading="lazy" alt="Eingelassener Schriftzug Ukulele an der Spitze des Ständers">Schriftzug an der Spitze</li>
-      </ul>
-    </article>
-
-    <article class="project breit">
-      <div class="buehne"><div class="modell-ansicht" data-modell="skiservice" data-farben="#7dbab6,#f29a6b" data-wege="0,0" data-dreh="-25" data-kipp="12" data-zoom="0.88"><img src="bilder/modell-skiservice.webp" width="800" height="800" loading="lazy" alt="3D-Modell der Skiservice-Halterung mit Gewindespindel"></div></div>
-      <div class="text">
-        <h3>Skiservice-Halterung</h3>
-        <p>Eine Halterung, die den Ski beim Skiservice festhält. Mit der Gewindespindel wird sie an die Tischkante geklemmt, der Ski kommt in die Aussparungen am oberen Ende.</p>
-        <p>Auf dem unteren Block sitzt ein kleines Bergmotiv.</p>
-      </div>
-      <dl>
-        <div><dt>Konstruktion</dt><dd>Onshape, zwei Teile</dd></div>
-        <div><dt>Maße</dt><dd>31 × 12 × 4 cm</dd></div>
-      </dl>
-    </article>
-
-    <article class="project breit">
-      <div class="buehne"><div class="modell-ansicht" data-modell="schluesselhaenger" data-farben="#7dbab6,#f29a6b,#f29a6b,#f29a6b" data-wege="0,0,0,0" data-dreh="-22" data-kipp="-24" data-zoom="0.98"><img src="bilder/modell-schluesselhaenger.webp" width="800" height="800" loading="lazy" alt="3D-Modell der Wandplatte mit Bergrelief und drei Klemmkeilen"></div></div>
-      <div class="text">
-        <h3>Schlüsselhänger im Bergmuster</h3>
-        <p>Eine kleine Platte für die Wand mit Platz für drei Schlüssel, gestaltet als Bergrelief.</p>
-        <p>Jeder Schlüssel hängt mit einem Band an einem Keil, im Modell orange. Den Keil legt man von oben in eine der Öffnungen. Weil sie nach unten enger wird, verkeilt er sich dort von selbst.</p>
-      </div>
-      <dl>
-        <div><dt>Konstruktion</dt><dd>Onshape, vier Teile</dd></div>
-        <div><dt>Maße</dt><dd>12 × 9 × 2 cm</dd></div>
-      </dl>
-    </article>
-  </section>
-
-  <section id="lebenslauf" class="tint">
-    <div class="wrap">
-      <div class="head">
-        <div>
-          <h2>Lebenslauf</h2>
-          <p class="links"><a href="lebenslauf/lebenslauf-janick-hoffmann.pdf">Deutsch (PDF)</a> <a href="lebenslauf/cv-janick-hoffmann.pdf" hreflang="en">Englisch (PDF)</a></p>
-        </div>
-        <img src="bilder/portraet.webp" width="480" height="600" loading="lazy" alt="Porträt von Janick Hoffmann">
-      </div>
-
-      <div class="cv">
-        <h3>Ausbildung</h3>
-        <ol>
-          <li>
-            <p class="when">10/2024 – 08/2027</p>
-            <div><h4>Bachelor Medizin-, Gesundheits- und Sporttechnologie</h4><p>Management Center Innsbruck, Österreich. Aktueller Notendurchschnitt: 1,0. Programmieren, Bewegungsanalyse, Leistungsmessverfahren, Anatomie</p></div>
-          </li>
-          <li>
-            <p class="when">09/2026 – 12/2026</p>
-            <div><h4>Auslandssemester</h4><p>University of Eastern Finland, Kuopio, Finnland. Notendurchschnitt: 5 von 5 (Bestnote). Webprogrammierung, Robotik, Mikroskopie, Digital Public Health, MATLAB</p></div>
-          </li>
-          <li>
-            <p class="when">08/2013 – 06/2022</p>
-            <div><h4>Abitur</h4><p>Grotefend-Gymnasium, Hann. Münden, Deutschland. Note: 1,0</p></div>
-          </li>
-          <li>
-            <p class="when">08/2019 – 01/2020</p>
-            <div><h4>Auslandsaufenthalt</h4><p>Revelstoke Secondary School, Kanada</p></div>
-          </li>
-        </ol>
-      </div>
-
-      <div class="cv">
-        <h3>Erfahrung</h3>
-        <ol>
-          <li>
-            <p class="when">08/2023 – 08/2024</p>
-            <div><h4>Bundesfreiwilligendienst</h4><p>Geschwister-Scholl-Gesamtschule, Deutschland</p></div>
-          </li>
-          <li>
-            <p class="when">11/2022 – 05/2023</p>
-            <div><h4>Koch</h4><p>The Roaring Rolle Inc., Kanada</p></div>
-          </li>
-          <li>
-            <p class="when">08/2022 – 10/2022</p>
-            <div><h4>Fertigung</h4><p>Kappa Optronics GmbH, Deutschland</p></div>
-          </li>
-          <li>
-            <p class="when">seit 2020, in den Ferien</p>
-            <div><h4>Mountainbikeguide</h4><p>Deutschland</p></div>
-          </li>
-          <li>
-            <p class="when">seit 2018, in den Ferien</p>
-            <div><h4>Jugendskilehrer</h4><p>Sports e.V., Österreich und Schweiz</p></div>
-          </li>
-        </ol>
-      </div>
-
-      <div class="cv">
-        <h3>Kenntnisse</h3>
-        <ol>
-          <li>
-            <p class="when">CAD</p>
-            <div><p>Onshape (sicher), Inventor (Grundkenntnisse)</p></div>
-          </li>
-          <li>
-            <p class="when">IT</p>
-            <div><p>Python und MS Office (vertieft), GitHub und LaTeX (sicher), MATLAB (gute Grundkenntnisse)</p></div>
-          </li>
-          <li>
-            <p class="when">Sprachen</p>
-            <div><p>Deutsch (Muttersprache), Englisch (C1), Spanisch (A1), Kleines Latinum</p></div>
-          </li>
-        </ol>
-      </div>
-
-      <div class="cv">
-        <h3>Interessen</h3>
-        <ol>
-          <li>
-            <p class="when">Sport</p>
-            <div><p>Skifahren, Mountainbike, Klettern, Spikeball</p></div>
-          </li>
-          <li>
-            <p class="when">Freizeit</p>
-            <div><p>Freunde treffen, Gesellschaftsspiele, Ukulele und Gitarre</p></div>
-          </li>
-        </ol>
-      </div>
+<main id="inhalt">
+  <section class="wrap" id="projekte" aria-label="Projekte">
+    <div class="filter" role="group" aria-label="Projekte filtern" hidden>
+      <button type="button" data-filter="" aria-pressed="true">Alle</button>
+      <button type="button" data-filter="studium" aria-pressed="false">Studium</button>
+      <button type="button" data-filter="privat" aria-pressed="false">Privat</button>
     </div>
-  </section>
-
-  <section id="fotos" class="wrap">
-    <h2>Fotos</h2>
-    <!-- Ein Foto = ein <li>. --v ist Breite geteilt durch Höhe, die Beschreibung (alt) steht auch unter dem großen Bild. -->
-    <ul class="fotos">
-      <li style="--v: 1.778"><a href="bilder/fotos/winterwald-gross.webp"><img src="bilder/fotos/winterwald.webp" width="1280" height="720" loading="lazy" alt="Dämmerung über dem verschneiten Wald, Finnland"></a></li>
-      <li style="--v: 0.750"><a href="bilder/fotos/sprung-gross.webp"><img src="bilder/fotos/sprung.webp" width="540" height="720" loading="lazy" alt="Sprung mit dem Mountainbike"></a></li>
-      <li style="--v: 0.750"><a href="bilder/fotos/ueber-den-wolken-gross.webp"><img src="bilder/fotos/ueber-den-wolken.webp" width="540" height="720" loading="lazy" alt="Im Schnee über den Wolken"></a></li>
-      <li style="--v: 1.000"><a href="bilder/fotos/inseln-gross.webp"><img src="bilder/fotos/inseln.webp" width="720" height="720" loading="lazy" alt="Aussicht auf Inseln und Meer, Lofoten"></a></li>
-      <li style="--v: 1.000"><a href="bilder/fotos/downhill-gross.webp"><img src="bilder/fotos/downhill.webp" width="720" height="720" loading="lazy" alt="Mit dem Mountainbike vor Gletschern"></a></li>
-      <li style="--v: 0.750"><a href="bilder/fotos/einbeinig-gross.webp"><img src="bilder/fotos/einbeinig.webp" width="540" height="720" loading="lazy" alt="Einbeinig auf der Piste"></a></li>
-      <li style="--v: 0.562"><a href="bilder/fotos/felsplateau-gross.webp"><img src="bilder/fotos/felsplateau.webp" width="405" height="720" loading="lazy" alt="Hoch über dem Wasser, Squamish in Kanada"></a></li>
-      <li style="--v: 1.333"><a href="bilder/fotos/roter-sand-gross.webp"><img src="bilder/fotos/roter-sand.webp" width="960" height="720" loading="lazy" alt="Sonnenuntergang auf rotem Sand, Kalahari"></a></li>
-      <li style="--v: 1.000"><a href="bilder/fotos/skitour-gross.webp"><img src="bilder/fotos/skitour.webp" width="582" height="582" loading="lazy" alt="Skitour im Nebel"></a></li>
-      <li style="--v: 0.750"><a href="bilder/fotos/wandern-gross.webp"><img src="bilder/fotos/wandern.webp" width="540" height="720" loading="lazy" alt="Wandern in den Bergen"></a></li>
-      <li style="--v: 1.000"><a href="bilder/fotos/schneegesicht-gross.webp"><img src="bilder/fotos/schneegesicht.webp" width="720" height="720" loading="lazy" alt="Viel Schnee im Gesicht"></a></li>
-      <li style="--v: 0.750"><a href="bilder/fotos/bouldern-gross.webp"><img src="bilder/fotos/bouldern.webp" width="540" height="720" loading="lazy" alt="Klettern am Überhang"></a></li>
-      <li style="--v: 0.750"><a href="bilder/fotos/stahlfigur-gross.webp"><img src="bilder/fotos/stahlfigur.webp" width="540" height="720" loading="lazy" alt="Daumen hoch neben einer Figur aus Stahl"></a></li>
-      <li style="--v: 0.562"><a href="bilder/fotos/altstadt-gross.webp"><img src="bilder/fotos/altstadt.webp" width="405" height="720" loading="lazy" alt="In der Altstadt von Tallinn"></a></li>
-      <li style="--v: 1.000"><a href="bilder/fotos/wassertal-gross.webp"><img src="bilder/fotos/wassertal.webp" width="720" height="720" loading="lazy" alt="Am Einstieg zum Trail „Wassertal“"></a></li>
-      <li style="--v: 0.750"><a href="bilder/fotos/lauf-gross.webp"><img src="bilder/fotos/lauf.webp" width="540" height="720" loading="lazy" alt="Unterwegs bei einem Lauf"></a></li>
-      <li style="--v: 0.750"><a href="bilder/fotos/bumerang-gross.webp"><img src="bilder/fotos/bumerang.webp" width="540" height="720" loading="lazy" alt="Bumerang werfen"></a></li>
-      <li style="--v: 0.562"><a href="bilder/fotos/sichern-gross.webp"><img src="bilder/fotos/sichern.webp" width="405" height="720" loading="lazy" alt="Sichern am Kletterfelsen"></a></li>
-      <li style="--v: 0.562"><a href="bilder/fotos/sagrada-familia-gross.webp"><img src="bilder/fotos/sagrada-familia.webp" width="405" height="720" loading="lazy" alt="Vor der Sagrada Família in Barcelona"></a></li>
+    <ul class="kacheln">
+      <li data-bereich="studium"><a href="hangboard.html">
+        <span class="bild"><img src="bilder/hangboard-vorne.webp" alt=""></span>
+        <h2>Smartes Hangboard</h2>
+        <p>Kletterboard, das Gewicht misst und durch das Training führt</p>
+      </a></li>
+      <li data-bereich="studium"><a href="babytrage.html">
+        <span class="bild"><img src="bilder/babytrage-vorne.webp" alt=""></span>
+        <h2>Modulare Babytrage</h2>
+        <p>Tragesystem mit austauschbaren Schultergurten und eigener Schnalle</p>
+      </a></li>
+      <li data-bereich="studium"><a href="peristaltikpumpe.html">
+        <span class="bild"><img src="bilder/modell-pumpe.webp" alt="" class="modellbild"></span>
+        <h2>Peristaltikpumpe</h2>
+        <p>Schlauchpumpe aus 79 Teilen, in Inventor konstruiert</p>
+      </a></li>
+      <li data-bereich="studium"><a href="snake.html">
+        <span class="bild"><img src="bilder/snake-spiel.webp" alt="" loading="lazy"></span>
+        <h2>Snake</h2>
+        <p>Der Klassiker in JavaScript, direkt spielbar</p>
+      </a></li>
+      <li data-bereich="studium"><a href="line-follower.html">
+        <span class="bild"><img src="bilder/line-follower-vorne.webp" alt="" loading="lazy"></span>
+        <h2>Line Follower 3000</h2>
+        <p>Roboter, der einer Linie folgt und Hindernisse umfährt</p>
+      </a></li>
+      <li data-bereich="studium"><a href="binge-journal.html">
+        <span class="bild"><img src="bilder/binge-journal-liste.webp" alt="" loading="lazy"></span>
+        <h2>Binge Journal</h2>
+        <p>Web-App für Filme und Serien mit eigenen Merklisten</p>
+      </a></li>
+      <li data-bereich="studium"><a href="nutrimate.html">
+        <span class="bild"><img src="bilder/nutrimate-app.webp" alt="" loading="lazy"></span>
+        <h2>NutriMate</h2>
+        <p>Geschäftsidee für einen KI-Coach zur Ernährung</p>
+      </a></li>
+      <li data-bereich="studium"><a href="einsamkeit.html">
+        <span class="bild"><img src="bilder/einsamkeit-app.webp" alt="" loading="lazy"></span>
+        <h2>App gegen Einsamkeit im Studium</h2>
+        <p>Prototyp, der Studierende Schritt für Schritt zusammenbringt</p>
+      </a></li>
+      <li data-bereich="privat"><a href="ukulelestaender.html">
+        <span class="bild"><img src="bilder/modell-ukulelestaender.webp" alt="" loading="lazy" class="modellbild"></span>
+        <h2>Ukuleleständer</h2>
+        <p>Selbst entworfen und im 3D-Druck entstanden</p>
+      </a></li>
+      <li data-bereich="privat"><a href="skiservice-halterung.html">
+        <span class="bild"><img src="bilder/modell-skiservice.webp" alt="" loading="lazy" class="modellbild"></span>
+        <h2>Skiservice-Halterung</h2>
+        <p>Hält den Ski beim Skiservice an der Tischkante fest</p>
+      </a></li>
+      <li data-bereich="privat"><a href="schluesselhaenger.html">
+        <span class="bild"><img src="bilder/modell-schluesselhaenger.webp" alt="" loading="lazy" class="modellbild"></span>
+        <h2>Schlüsselhänger im Bergmuster</h2>
+        <p>Bergrelief für die Wand mit Platz für drei Schlüssel</p>
+      </a></li>
     </ul>
   </section>
-
-  <dialog id="grossbild" aria-label="Foto groß">
-    <img src="data:," alt="">
-    <p aria-live="polite"></p>
-    <div>
-      <button type="button" data-schritt="-1">Zurück</button>
-      <button type="button" data-schritt="1">Weiter</button>
-      <button type="button">Schließen</button>
-    </div>
-  </dialog>
 </main>
 
 <footer id="kontakt" class="field">
@@ -502,7 +129,6 @@
   </div>
 </footer>
 
-<script src="modelle/ansicht.js" defer></script>
-<script src="fotos.js" defer></script>
+<script src="kacheln.js" defer></script>
 </body>
 </html>

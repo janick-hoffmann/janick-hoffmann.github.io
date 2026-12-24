@@ -6,6 +6,7 @@
 // NAME.js wird erst geladen, wenn die Ansicht in die Nähe des Bildschirms kommt.
 // Ohne WebGL bleibt das Standbild im Container stehen.
 (() => {
+  const ORDNER = document.currentScript.src.replace(/[^/]*$/, '');
   const KNICK = Math.cos(35 * Math.PI / 180); // ab diesem Winkel gilt eine Kante als scharf
 
   const VERTEX = `#version 300 es
@@ -155,7 +156,7 @@
     leinwand.setAttribute('role', 'img');
     leinwand.setAttribute('aria-label', `${feld.querySelector('img').alt}. ${document.documentElement.lang === 'en' ? 'Rotate with the arrow keys.' : 'Mit den Pfeiltasten drehen.'}`);
     feld.replaceChildren(leinwand);
-    for (const el of feld.closest('section').querySelectorAll('[hidden]')) el.hidden = false;
+    for (const el of feld.closest('section, article').querySelectorAll('[hidden]')) el.hidden = false;
 
     const groesse = new ResizeObserver(() => {
       const d = Math.min(devicePixelRatio || 1, 2);
@@ -170,7 +171,7 @@
       if (!isIntersecting) continue;
       naehe.unobserve(target);
       const skript = document.createElement('script');
-      skript.src = `modelle/${target.dataset.modell}.js`;
+      skript.src = `${ORDNER}${target.dataset.modell}.js`;
       skript.onload = () => starten(target);
       document.head.append(skript);
     }

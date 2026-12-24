@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<!-- Automatisch erzeugt, nicht von Hand ändern. Siehe werkzeuge/bauen.mjs -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Modular baby carrier | Janick Hoffmann</title>
+  <meta name="description" content="Carrier with interchangeable shoulder straps and its own buckle design">
+  <meta property="og:title" content="Modular baby carrier">
+  <meta property="og:description" content="Carrier with interchangeable shoulder straps and its own buckle design">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://janick-hoffmann.github.io/en/babytrage.html">
+  <link rel="alternate" hreflang="de" href="https://janick-hoffmann.github.io/babytrage.html">
+  <link rel="alternate" hreflang="en" href="https://janick-hoffmann.github.io/en/babytrage.html">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../darstellung.js"></script>
+</head>
+<body>
+
+<a class="skip" href="#inhalt">Skip to content</a>
+
+<header class="field">
+  <div class="wrap">
+    <div class="leiste">
+      <nav aria-label="Main navigation">
+        <a class="name" href="index.html">Janick Hoffmann</a>
+        <a href="index.html" aria-current="true">Projects</a>
+        <a href="lebenslauf.html">CV</a>
+        <a href="fotos.html">Photos</a>
+        <a href="#kontakt">Contact</a>
+      </nav>
+      <div class="wahl">
+        <a href="../babytrage.html" hreflang="de" lang="de">Deutsch</a>
+        <a href="babytrage.html" hreflang="en" lang="en" aria-current="true">English</a>
+        <button type="button" id="darstellung" aria-label="Dark mode" title="Light or dark" hidden>
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <path class="mond" d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/>
+            <g class="sonne"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></g>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="intro">
+      <h1>Modular baby carrier</h1>
+      <p>No baby carrier fits everyone. Twelve interviews with midwives, parents and babywearing experts made that clear. Our answer is a carrier with interchangeable shoulder straps, so that several people can share one.</p>
+    </div>
+  </div>
+</header>
+
+<main id="inhalt">
+  <article class="wrap projekt">
+    <div class="einstieg">
+      <div class="foto"><img src="../bilder/babytrage-vorne.webp" width="700" height="810" loading="lazy" alt="Prototype of the baby carrier worn on the front: light linen with a blue star sewn on"></div>
+      <div class="text">
+        <p>Over four sprints we made a sewn prototype with two strap shapes, comfort tests, a risk analysis and a buckle of our own design.</p>
+        <p class="links"><a href="../projekte/babytrage-praesentation.pdf">Open presentation (PDF, in German, 6.5&nbsp;MB)</a></p>
+      </div>
+    </div>
+
+    <dl class="fakten">
+      <div><dt>Courses</dt><dd>Device Design and Ergonomics, Usability and User Experience</dd></div>
+      <div><dt>Semester</dt><dd>4th semester</dd></div>
+      <div><dt>Type</dt><dd>Group project</dd></div>
+      <div><dt>My part</dt><dd>Design of the buckle, requirements and testing, plus work in every phase</dd></div>
+    </dl>
+
+    <ul class="gallery">
+      <li><img src="../bilder/babytrage-anpassen.webp" width="640" height="800" loading="lazy" alt="Pieces of yellow fabric held against a person's shoulder and stomach">Fitting the sewing pattern directly on the body</li>
+      <li><img src="../bilder/babytrage-gurte.webp" width="640" height="800" loading="lazy" alt="A narrow white and a wide blue shoulder strap side by side">Two strap shapes: backpack strap and wide strap</li>
+      <li><img src="../bilder/babytrage-seite.webp" width="560" height="700" loading="lazy" alt="Baby carrier from the side, filled with two dry bags">Trying it out with dry bags instead of a baby</li>
+      <li><img src="../bilder/babytrage-ruecken.webp" width="640" height="800" loading="lazy" alt="Back view: the two different straps cross over">Both strap shapes compared directly</li>
+    </ul>
+
+    <section class="modell">
+      <div class="buehne">
+        <!-- Farben und Wege gelten der Reihe nach für: Gehäuse, Zunge, Stift, Platte -->
+        <div class="modell-ansicht" data-modell="schnalle" data-farben="#7dbab6,#f29a6b,#ffffff,#2f8083" data-wege="-16,0,13,21">
+          <img src="../bilder/schnalle-modell.webp" width="690" height="517" loading="lazy" alt="3D model of the buckle, taken apart into four pieces">
+        </div>
+        <div class="bedienung" hidden>
+          <button type="button" data-kipp="40">Back view</button>
+          <button type="button" data-kipp="-62" data-zerlegen="0">Window</button>
+          <label for="schnalle-zerlegen">Take apart</label>
+          <input type="range" id="schnalle-zerlegen" min="0" max="100" value="100" autocomplete="off">
+        </div>
+      </div>
+      <div class="text">
+        <h2>My focus: the buckle</h2>
+        <p>A buckle that isn't fully closed was one of the biggest risks in our analysis. That is why this one shows whether it is closed: the white pin only appears in the window once the buckle has clicked into place.</p>
+        <p>I designed it in Onshape and 3D printed three versions.</p>
+        <p hidden>Drag the model sideways to rotate it.</p>
+      </div>
+      <ul class="versionen">
+        <li><img src="../bilder/schnalle-version-1.webp" width="820" height="728" loading="lazy" alt="White printed buckle, clipped together">Version 1</li>
+        <li><img src="../bilder/schnalle-version-2.webp" width="820" height="687" loading="lazy" alt="Individual parts of the second, dark buckle">Version 2</li>
+        <li><img src="../bilder/schnalle-version-3.webp" width="818" height="451" loading="lazy" alt="Closed buckle with the white pin visible in the window">Version 3, closed</li>
+      </ul>
+    </section>
+  </article>
+  <nav class="wrap blaettern" aria-label="More projects">
+      <div>
+        <a class="zurueck" href="hangboard.html"><span>Previous project</span> <strong>Smart hangboard</strong></a>
+        <a class="weiter" href="peristaltikpumpe.html"><span>Next project</span> <strong>Peristaltic pump</strong></a>
+      </div>
+      <a href="index.html">All projects</a>
+  </nav>
+</main>
+
+<footer id="kontakt" class="field">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p><a class="mail" href="mailto:janick.hoffmann.email@gmail.com">janick.hoffmann.email@gmail.com</a></p>
+    <ul>
+      <li><a href="https://github.com/janick-hoffmann">GitHub</a></li>
+      <li>Innsbruck, Austria</li>
+    </ul>
+  </div>
+</footer>
+
+<script src="../modelle/ansicht.js" defer></script>
+</body>
+</html>

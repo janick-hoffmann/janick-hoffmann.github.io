@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<!-- Automatisch erzeugt, nicht von Hand ändern. Siehe werkzeuge/bauen.mjs -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Peristaltic pump | Janick Hoffmann</title>
+  <meta name="description" content="Hose pump with 79 parts, designed in Inventor">
+  <meta property="og:title" content="Peristaltic pump">
+  <meta property="og:description" content="Hose pump with 79 parts, designed in Inventor">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://janick-hoffmann.github.io/en/peristaltikpumpe.html">
+  <link rel="alternate" hreflang="de" href="https://janick-hoffmann.github.io/peristaltikpumpe.html">
+  <link rel="alternate" hreflang="en" href="https://janick-hoffmann.github.io/en/peristaltikpumpe.html">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../darstellung.js"></script>
+</head>
+<body>
+
+<a class="skip" href="#inhalt">Skip to content</a>
+
+<header class="field">
+  <div class="wrap">
+    <div class="leiste">
+      <nav aria-label="Main navigation">
+        <a class="name" href="index.html">Janick Hoffmann</a>
+        <a href="index.html" aria-current="true">Projects</a>
+        <a href="lebenslauf.html">CV</a>
+        <a href="fotos.html">Photos</a>
+        <a href="#kontakt">Contact</a>
+      </nav>
+      <div class="wahl">
+        <a href="../peristaltikpumpe.html" hreflang="de" lang="de">Deutsch</a>
+        <a href="peristaltikpumpe.html" hreflang="en" lang="en" aria-current="true">English</a>
+        <button type="button" id="darstellung" aria-label="Dark mode" title="Light or dark" hidden>
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <path class="mond" d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/>
+            <g class="sonne"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></g>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="intro">
+      <h1>Peristaltic pump</h1>
+      <p>A hose pump, from the first hand sketch to the finished assembly in Autodesk Inventor. Rollers squeeze a hose and push the liquid along without it ever touching the mechanics.</p>
+    </div>
+  </div>
+</header>
+
+<main id="inhalt">
+  <article class="wrap projekt">
+    <div class="einstieg">
+      <div class="foto"><img src="../bilder/pumpe-skizze.webp" width="840" height="630" loading="lazy" alt="Hand sketch of the pump in two views with German labels for support roller, shaft, pump roller, hose and mounting bracket"></div>
+      <div class="text">
+        <p>It started with the calculations: to pump 5.5 litres per minute, the disc has to turn about 19.5 times per minute. Looking back, the pump is somewhat oversized, especially the shaft. I learned a lot about bearings and torque transmission.</p>
+      </div>
+    </div>
+
+    <dl class="fakten">
+      <div><dt>Course</dt><dd>Mechanical Design and CAD</dd></div>
+      <div><dt>Semester</dt><dd>1st semester</dd></div>
+      <div><dt>Type</dt><dd>Final project, individual work</dd></div>
+      <div><dt>Dimensions</dt><dd>45 × 40 × 15 cm</dd></div>
+    </dl>
+
+    <section class="modell">
+      <div class="buehne">
+        <!-- Reihenfolge: Gehäuse, Wellenlager, Welle, Drehscheibe, Pumprollen, Stützrollen, Deckel, Deckelschrauben -->
+        <div class="modell-ansicht" data-modell="pumpe" data-farben="#7dbab6,#ffffff,#2f8083,#b9dcd9,#f29a6b,#ffffff,#2f8083,#ffffff" data-wege="-150,-80,-35,0,35,35,135,180" data-dreh="-150" data-kipp="24" data-zoom="0.93">
+          <img src="../bilder/modell-pumpe.webp" width="800" height="600" loading="lazy" alt="3D model of the pump, taken apart into its assemblies">
+        </div>
+        <div class="bedienung" hidden>
+          <label for="pumpe-zerlegen">Take apart</label>
+          <input type="range" id="pumpe-zerlegen" min="0" max="100" value="100" autocomplete="off">
+        </div>
+      </div>
+      <div class="text">
+        <h2>79 parts, one assembly</h2>
+        <p>I designed the housing, lid, disc, shaft and rollers myself. The rest are standard parts such as ball bearings, screws and retaining rings.</p>
+        <p>Four pump rollers (orange) squeeze the hose, and the four waisted support rollers in between keep it centred.</p>
+        <p hidden>Drag the model sideways to rotate it.</p>
+      </div>
+    </section>
+  </article>
+  <nav class="wrap blaettern" aria-label="More projects">
+      <div>
+        <a class="zurueck" href="babytrage.html"><span>Previous project</span> <strong>Modular baby carrier</strong></a>
+        <a class="weiter" href="snake.html"><span>Next project</span> <strong>Snake</strong></a>
+      </div>
+      <a href="index.html">All projects</a>
+  </nav>
+</main>
+
+<footer id="kontakt" class="field">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p><a class="mail" href="mailto:janick.hoffmann.email@gmail.com">janick.hoffmann.email@gmail.com</a></p>
+    <ul>
+      <li><a href="https://github.com/janick-hoffmann">GitHub</a></li>
+      <li>Innsbruck, Austria</li>
+    </ul>
+  </div>
+</footer>
+
+<script src="../modelle/ansicht.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+[
+  {
+    "name": "hangboard",
+    "titel": "Smartes Hangboard",
+    "kurz": "Kletterboard, das Gewicht misst und durch das Training führt",
+    "bereich": "studium",
+    "bild": "bilder/hangboard-vorne.webp",
+    "alt": "Hangboard aus Holz mit grün leuchtenden LEDs und kleinem Display, daran hängt eine Gewichtsscheibe"
+  },
+  {
+    "name": "babytrage",
+    "titel": "Modulare Babytrage",
+    "kurz": "Tragesystem mit austauschbaren Schultergurten und eigener Schnalle",
+    "bereich": "studium",
+    "bild": "bilder/babytrage-vorne.webp",
+    "alt": "Prototyp der Babytrage von vorne getragen: helles Leinen mit aufgenähtem blauem Stern"
+  },
+  {
+    "name": "peristaltikpumpe",
+    "titel": "Peristaltikpumpe",
+    "kurz": "Schlauchpumpe aus 79 Teilen, in Inventor konstruiert",
+    "bereich": "studium",
+    "bild": "bilder/modell-pumpe.webp",
+    "alt": "3D-Modell der Pumpe, in ihre Baugruppen zerlegt"
+  },
+  {
+    "name": "snake",
+    "titel": "Snake",
+    "kurz": "Der Klassiker in JavaScript, direkt spielbar",
+    "bereich": "studium",
+    "bild": "bilder/snake-spiel.webp",
+    "alt": "Spielfeld von Snake mit blauer Schlange und rotem Futter"
+  },
+  {
+    "name": "line-follower",
+    "titel": "Line Follower 3000",
+    "kurz": "Roboter, der einer Linie folgt und Hindernisse umfährt",
+    "bereich": "studium",
+    "bild": "bilder/line-follower-vorne.webp",
+    "alt": "Kleiner runder Roboter von vorne: zwei Ultraschallsensoren wie Augen, obenauf ein Batteriefach"
+  },
+  {
+    "name": "binge-journal",
+    "titel": "Binge Journal",
+    "kurz": "Web-App für Filme und Serien mit eigenen Merklisten",
+    "bereich": "studium",
+    "bild": "bilder/binge-journal-liste.webp",
+    "alt": "Binge Journal mit Filmpostern in den Listen Watchlist und Already Watched"
+  },
+  {
+    "name": "nutrimate",
+    "titel": "NutriMate",
+    "kurz": "Geschäftsidee für einen KI-Coach zur Ernährung",
+    "bereich": "studium",
+    "bild": "bilder/nutrimate-app.webp",
+    "alt": "Drei App-Entwürfe von NutriMate: Kalorienübersicht, Glukoseverlauf und Chat mit dem KI-Coach"
+  },
+  {
+    "name": "einsamkeit",
+    "titel": "App gegen Einsamkeit im Studium",
+    "kurz": "Prototyp, der Studierende Schritt für Schritt zusammenbringt",
+    "bereich": "studium",
+    "bild": "bilder/einsamkeit-app.webp",
+    "alt": "Drei Bildschirme der App: Benachrichtigungen, Startseite und Profil"
+  },
+  {
+    "name": "ukulelestaender",
+    "titel": "Ukuleleständer",
+    "kurz": "Selbst entworfen und im 3D-Druck entstanden",
+    "bereich": "privat",
+    "bild": "bilder/modell-ukulelestaender.webp",
+    "alt": "3D-Modell des Ukuleleständers"
+  },
+  {
+    "name": "skiservice-halterung",
+    "titel": "Skiservice-Halterung",
+    "kurz": "Hält den Ski beim Skiservice an der Tischkante fest",
+    "bereich": "privat",
+    "bild": "bilder/modell-skiservice.webp",
+    "alt": "3D-Modell der Skiservice-Halterung mit Gewindespindel"
+  },
+  {
+    "name": "schluesselhaenger",
+    "titel": "Schlüsselhänger im Bergmuster",
+    "kurz": "Bergrelief für die Wand mit Platz für drei Schlüssel",
+    "bereich": "privat",
+    "bild": "bilder/modell-schluesselhaenger.webp",
+    "alt": "3D-Modell der Wandplatte mit Bergrelief und drei Klemmkeilen"
+  }
+]

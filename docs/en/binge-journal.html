@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<!-- Automatisch erzeugt, nicht von Hand ändern. Siehe werkzeuge/bauen.mjs -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Binge Journal | Janick Hoffmann</title>
+  <meta name="description" content="Web app for films and series with your own watchlists">
+  <meta property="og:title" content="Binge Journal">
+  <meta property="og:description" content="Web app for films and series with your own watchlists">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://janick-hoffmann.github.io/en/binge-journal.html">
+  <link rel="alternate" hreflang="de" href="https://janick-hoffmann.github.io/binge-journal.html">
+  <link rel="alternate" hreflang="en" href="https://janick-hoffmann.github.io/en/binge-journal.html">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../darstellung.js"></script>
+</head>
+<body>
+
+<a class="skip" href="#inhalt">Skip to content</a>
+
+<header class="field">
+  <div class="wrap">
+    <div class="leiste">
+      <nav aria-label="Main navigation">
+        <a class="name" href="index.html">Janick Hoffmann</a>
+        <a href="index.html" aria-current="true">Projects</a>
+        <a href="lebenslauf.html">CV</a>
+        <a href="fotos.html">Photos</a>
+        <a href="#kontakt">Contact</a>
+      </nav>
+      <div class="wahl">
+        <a href="../binge-journal.html" hreflang="de" lang="de">Deutsch</a>
+        <a href="binge-journal.html" hreflang="en" lang="en" aria-current="true">English</a>
+        <button type="button" id="darstellung" aria-label="Dark mode" title="Light or dark" hidden>
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <path class="mond" d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/>
+            <g class="sonne"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></g>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="intro">
+      <h1>Binge Journal</h1>
+      <p>A web app for anyone who wants to keep track of films and series: browse trends, search for titles, watch trailers and note what to watch next and what you have already seen.</p>
+    </div>
+  </div>
+</header>
+
+<main id="inhalt">
+  <article class="wrap projekt">
+    <div class="einstieg">
+      <div class="foto"><img src="../bilder/binge-journal-liste.webp" width="840" height="630" loading="lazy" alt="Binge Journal with film posters in the lists Watchlist and Already Watched"></div>
+      <div class="text">
+        <p>It is built with React and Bootstrap and gets its data from the film database TMDB. Your lists are stored in the browser, so you don't need an account.</p>
+        <p class="links"><a href="https://janick-hoffmann.github.io/Binge-Journal/">Try the app</a></p>
+      </div>
+    </div>
+
+    <dl class="fakten">
+      <div><dt>Course</dt><dd>Web Programming 1</dd></div>
+      <div><dt>Semester</dt><dd>5th semester</dd></div>
+      <div><dt>Semester abroad</dt><dd>University of Eastern Finland, Kuopio</dd></div>
+      <div><dt>Type</dt><dd>Final project, individual work</dd></div>
+    </dl>
+
+    <ul class="medien zwei">
+      <li><img src="../bilder/binge-journal-suche.webp" width="1264" height="860" loading="lazy" alt="Search results for Toy Story as a grid of film posters">Search for films and series</li>
+      <li><img src="../bilder/binge-journal-detail.webp" width="1264" height="860" loading="lazy" alt="Detail view of a film with poster, description, rating and trailer">Details with trailer and save function</li>
+    </ul>
+  </article>
+  <nav class="wrap blaettern" aria-label="More projects">
+      <div>
+        <a class="zurueck" href="line-follower.html"><span>Previous project</span> <strong>Line Follower 3000</strong></a>
+        <a class="weiter" href="nutrimate.html"><span>Next project</span> <strong>NutriMate</strong></a>
+      </div>
+      <a href="index.html">All projects</a>
+  </nav>
+</main>
+
+<footer id="kontakt" class="field">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p><a class="mail" href="mailto:janick.hoffmann.email@gmail.com">janick.hoffmann.email@gmail.com</a></p>
+    <ul>
+      <li><a href="https://github.com/janick-hoffmann">GitHub</a></li>
+      <li>Innsbruck, Austria</li>
+    </ul>
+  </div>
+</footer>
+
+</body>
+</html>

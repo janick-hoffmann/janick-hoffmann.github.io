@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<!-- Automatisch erzeugt, nicht von Hand ändern. Siehe werkzeuge/bauen.mjs -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Line Follower 3000 | Janick Hoffmann</title>
+  <meta name="description" content="Robot that follows a line and drives around obstacles">
+  <meta property="og:title" content="Line Follower 3000">
+  <meta property="og:description" content="Robot that follows a line and drives around obstacles">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://janick-hoffmann.github.io/en/line-follower.html">
+  <link rel="alternate" hreflang="de" href="https://janick-hoffmann.github.io/line-follower.html">
+  <link rel="alternate" hreflang="en" href="https://janick-hoffmann.github.io/en/line-follower.html">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../darstellung.js"></script>
+</head>
+<body>
+
+<a class="skip" href="#inhalt">Skip to content</a>
+
+<header class="field">
+  <div class="wrap">
+    <div class="leiste">
+      <nav aria-label="Main navigation">
+        <a class="name" href="index.html">Janick Hoffmann</a>
+        <a href="index.html" aria-current="true">Projects</a>
+        <a href="lebenslauf.html">CV</a>
+        <a href="fotos.html">Photos</a>
+        <a href="#kontakt">Contact</a>
+      </nav>
+      <div class="wahl">
+        <a href="../line-follower.html" hreflang="de" lang="de">Deutsch</a>
+        <a href="line-follower.html" hreflang="en" lang="en" aria-current="true">English</a>
+        <button type="button" id="darstellung" aria-label="Dark mode" title="Light or dark" hidden>
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <path class="mond" d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/>
+            <g class="sonne"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></g>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="intro">
+      <h1>Line Follower 3000</h1>
+      <p>A small robot that follows a black line, drives around obstacles and then finds its own way back to the line.</p>
+    </div>
+  </div>
+</header>
+
+<main id="inhalt">
+  <article class="wrap projekt">
+    <div class="einstieg">
+      <div class="foto"><img src="../bilder/line-follower-vorne.webp" width="840" height="630" alt="Small round robot seen from the front: two ultrasonic sensors like eyes, with a battery holder on top"></div>
+      <div class="text">
+        <p>It is based on the AlphaBot2 robot kit with an Arduino Uno. Five infrared sensors on the underside detect the line, and a PID controller steers back harder the further the robot drifts off.</p>
+        <p class="links"><a href="../projekte/line-follower-praesentation.pdf">Open presentation (PDF, 4.1&nbsp;MB)</a> <a href="https://github.com/janick-hoffmann/janick-hoffmann.github.io/blob/main/docs/projekte/line-follower.ino">View code (GitHub)</a></p>
+      </div>
+    </div>
+
+    <dl class="fakten">
+      <div><dt>Course</dt><dd>Robotics</dd></div>
+      <div><dt>Semester</dt><dd>5th semester</dd></div>
+      <div><dt>Semester abroad</dt><dd>University of Eastern Finland, Kuopio</dd></div>
+      <div><dt>Type</dt><dd>Project in a team of four</dd></div>
+      <div><dt>My part</dt><dd>Programming the obstacle avoidance</dd></div>
+    </dl>
+
+    <section class="modell">
+      <div class="buehne">
+        <svg class="skizze" viewBox="0 0 800 430" role="img" aria-label="Sketch from above: the robot follows a line towards a bottle, turns right, drives around it in an arc and returns to the line">
+          <defs><g id="lf-roboter"><rect x="-26" y="-78" width="52" height="22" rx="6"/><rect x="-26" y="56" width="52" height="22" rx="6"/><circle class="platte" r="70"/><circle cx="50" cy="-17" r="11"/><circle cx="50" cy="17" r="11"/></g></defs>
+          <path class="linie" d="M0 160H800"/>
+          <path class="weg" d="M195 160 L248 248 L313 312 L400 335 L488 312 L552 248 L600 130 L640 160"/>
+          <circle class="flasche" cx="400" cy="160" r="50"/><circle class="deckel" cx="400" cy="160" r="19"/>
+          <use href="#lf-roboter" transform="translate(195 160) rotate(0)"/>
+          <use href="#lf-roboter" transform="translate(400 335) rotate(0)"/>
+          <use href="#lf-roboter" transform="translate(690 160) rotate(0)"/>
+          <path class="mass" d="M270 98V74H350V98"/><text class="wert" x="310" y="56">under 8 cm</text>
+          <g class="nr"><circle cx="178" cy="160" r="21"/><text x="178" y="170">1</text></g>
+          <g class="nr"><circle cx="383" cy="335" r="21"/><text x="383" y="345">2</text></g>
+          <g class="nr"><circle cx="571" cy="206" r="21"/><text x="571" y="216">3</text></g>
+          <g class="nr"><circle cx="673" cy="160" r="21"/><text x="673" y="170">4</text></g>
+        </svg>
+      </div>
+      <div class="text">
+        <h2>My focus: driving around obstacles</h2>
+        <ol class="schritte">
+          <li>The ultrasonic sensor reports a distance of less than 8 cm three times in a row. The robot brakes and turns right.</li>
+          <li>It feels its way around the obstacle: turn towards it, measure the distance, turn away again to match, move forward a little.</li>
+          <li>It repeats this until the infrared sensors see the line. After 30 seconds without a line, it stops.</li>
+          <li>Once on the line, it turns back to its original direction and carries on.</li>
+        </ol>
+      </div>
+      <ul class="medien paar">
+        <li><img src="../bilder/line-follower-hindernis.webp" width="792" height="560" loading="lazy" alt="Robot with a red light next to a red drinking bottle standing on the line">Red light: obstacle detected, the robot drives around it</li>
+        <li><img src="../bilder/line-follower-start.webp" width="848" height="453" loading="lazy" alt="Robot with a blue light at the start of a painted line">Blue light: calibrated and ready to start</li>
+      </ul>
+    </section>
+  </article>
+  <nav class="wrap blaettern" aria-label="More projects">
+      <div>
+        <a class="zurueck" href="snake.html"><span>Previous project</span> <strong>Snake</strong></a>
+        <a class="weiter" href="binge-journal.html"><span>Next project</span> <strong>Binge Journal</strong></a>
+      </div>
+      <a href="index.html">All projects</a>
+  </nav>
+</main>
+
+<footer id="kontakt" class="field">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p><a class="mail" href="mailto:janick.hoffmann.email@gmail.com">janick.hoffmann.email@gmail.com</a></p>
+    <ul>
+      <li><a href="https://github.com/janick-hoffmann">GitHub</a></li>
+      <li>Innsbruck, Austria</li>
+    </ul>
+  </div>
+</footer>
+
+</body>
+</html>

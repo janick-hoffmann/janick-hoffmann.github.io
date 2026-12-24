@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<!-- Automatisch erzeugt, nicht von Hand ändern. Siehe werkzeuge/bauen.mjs -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart hangboard | Janick Hoffmann</title>
+  <meta name="description" content="Climbing board that measures weight and guides your workout">
+  <meta property="og:title" content="Smart hangboard">
+  <meta property="og:description" content="Climbing board that measures weight and guides your workout">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://janick-hoffmann.github.io/en/hangboard.html">
+  <link rel="alternate" hreflang="de" href="https://janick-hoffmann.github.io/hangboard.html">
+  <link rel="alternate" hreflang="en" href="https://janick-hoffmann.github.io/en/hangboard.html">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../darstellung.js"></script>
+</head>
+<body>
+
+<a class="skip" href="#inhalt">Skip to content</a>
+
+<header class="field">
+  <div class="wrap">
+    <div class="leiste">
+      <nav aria-label="Main navigation">
+        <a class="name" href="index.html">Janick Hoffmann</a>
+        <a href="index.html" aria-current="true">Projects</a>
+        <a href="lebenslauf.html">CV</a>
+        <a href="fotos.html">Photos</a>
+        <a href="#kontakt">Contact</a>
+      </nav>
+      <div class="wahl">
+        <a href="../hangboard.html" hreflang="de" lang="de">Deutsch</a>
+        <a href="hangboard.html" hreflang="en" lang="en" aria-current="true">English</a>
+        <button type="button" id="darstellung" aria-label="Dark mode" title="Light or dark" hidden>
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <path class="mond" d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/>
+            <g class="sonne"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></g>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="intro">
+      <h1>Smart hangboard</h1>
+      <p>A training board for climbing that takes its own measurements: four load cells record the weight on the board, and LEDs show which holds come next.</p>
+    </div>
+  </div>
+</header>
+
+<main id="inhalt">
+  <article class="wrap projekt">
+    <div class="einstieg">
+      <div class="foto"><img src="../bilder/hangboard-vorne.webp" width="840" height="630" loading="lazy" alt="Wooden hangboard with green LEDs and a small display, with a weight plate hanging from it"></div>
+      <div class="text">
+        <p>It is controlled by an ESP32 with a display and a rotary knob. The board counts pull-ups, measures weight and time, and guides you through workouts that we put together in our own app and send over via Bluetooth.</p>
+        <p>The biggest challenge was the mechanics, because the torque of the board puts strain on the load cell mounts. Next time we would plan in linear guides and metal brackets.</p>
+        <p class="links"><a href="../projekte/hangboard-praesentation.pdf">Open presentation (PDF, in German, 2.4&nbsp;MB)</a></p>
+      </div>
+    </div>
+
+    <dl class="fakten">
+      <div><dt>Course</dt><dd>Programming Exercise 3</dd></div>
+      <div><dt>Semester</dt><dd>3rd semester</dd></div>
+      <div><dt>Type</dt><dd>Project in a team of three</dd></div>
+      <div><dt>My part</dt><dd>Mainly the load cell measurements and programming the board</dd></div>
+    </dl>
+
+    <ul class="gallery">
+      <li><img src="../bilder/hangboard-steckbrett.webp" width="640" height="800" loading="lazy" alt="Breadboard with ESP32, display and load cell in front of the wired board">First setup on the breadboard</li>
+      <li><img src="../bilder/hangboard-steuerung.webp" width="640" height="800" loading="lazy" alt="Soldered circuit board with ESP32, rotary knob and display on a workbench">Soldered controller with ESP32</li>
+      <li><img src="../bilder/hangboard-rueckseite.webp" width="640" height="800" loading="lazy" alt="Back of the board with load cells, amplifiers, a speaker and lots of cables">Back with load cells and amplifiers</li>
+      <li><img src="../bilder/hangboard-bedienung.webp" width="640" height="800" loading="lazy" alt="Display, switch and rotary knob to the left of the board">Controls right on the board</li>
+    </ul>
+    <ul class="medien">
+      <li><img src="../bilder/hangboard-app.webp" width="1281" height="863" loading="lazy" alt="App with numbered holds and fields for repetitions, hang time and rest">Putting together workouts in the app</li>
+      <li><img src="../bilder/hangboard-display.webp" width="900" height="705" loading="lazy" alt="Display with the menu items workouts, pull-ups, weight measurement, time measurement and settings">Main menu on the display</li>
+      <li><video src="../videos/hangboard-leds.mp4" poster="../bilder/hangboard-leds.webp" width="848" height="480" controls muted loop playsinline preload="none" aria-label="In the dark, the LEDs of the holds light up green one after another"></video>LED test in the dark (video, 13 seconds)</li>
+    </ul>
+  </article>
+  <nav class="wrap blaettern" aria-label="More projects">
+      <div>
+        <a class="weiter" href="babytrage.html"><span>Next project</span> <strong>Modular baby carrier</strong></a>
+      </div>
+      <a href="index.html">All projects</a>
+  </nav>
+</main>
+
+<footer id="kontakt" class="field">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p><a class="mail" href="mailto:janick.hoffmann.email@gmail.com">janick.hoffmann.email@gmail.com</a></p>
+    <ul>
+      <li><a href="https://github.com/janick-hoffmann">GitHub</a></li>
+      <li>Innsbruck, Austria</li>
+    </ul>
+  </div>
+</footer>
+
+</body>
+</html>

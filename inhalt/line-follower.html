@@ -1,0 +1,49 @@
+<p class="einleitung">Ein kleiner Roboter, der einer schwarzen Linie folgt, Hindernisse umfährt und danach von selbst auf die Linie zurückfindet.</p>
+
+<div class="einstieg">
+  <div class="foto"><img src="bilder/line-follower-vorne.webp" width="840" height="630" alt="Kleiner runder Roboter von vorne: zwei Ultraschallsensoren wie Augen, obenauf ein Batteriefach"></div>
+  <div class="text">
+    <p>Grundlage ist das Roboter-Kit AlphaBot2 mit einem Arduino Uno. Fünf Infrarotsensoren an der Unterseite erkennen die Linie, und ein PID-Regler lenkt umso stärker gegen, je weiter der Roboter abdriftet.</p>
+    <p class="links"><a href="projekte/line-follower-praesentation.pdf">Präsentation öffnen (PDF, Englisch, 4,1&nbsp;MB)</a> <a href="https://github.com/janick-hoffmann/janick-hoffmann.github.io/blob/main/docs/projekte/line-follower.ino">Programm ansehen (GitHub)</a></p>
+  </div>
+</div>
+
+<dl class="fakten">
+  <div><dt>Modul</dt><dd>Robotics</dd></div>
+  <div><dt>Zeitraum</dt><dd>5. Semester</dd></div>
+  <div><dt>Auslandssemester</dt><dd>University of Eastern Finland, Kuopio</dd></div>
+  <div><dt>Art</dt><dd>Projekt zu viert</dd></div>
+  <div><dt>Mein Anteil</dt><dd>Programmierung der Hindernis&shy;umfahrung</dd></div>
+</dl>
+
+<section class="modell">
+  <div class="buehne">
+    <svg class="skizze" viewBox="0 0 800 430" role="img" aria-label="Skizze von oben: Der Roboter fährt auf einer Linie auf eine Flasche zu, weicht nach rechts aus, fährt im Bogen um sie herum und kehrt auf die Linie zurück">
+      <defs><g id="lf-roboter"><rect x="-26" y="-78" width="52" height="22" rx="6"/><rect x="-26" y="56" width="52" height="22" rx="6"/><circle class="platte" r="70"/><circle cx="50" cy="-17" r="11"/><circle cx="50" cy="17" r="11"/></g></defs>
+      <path class="linie" d="M0 160H800"/>
+      <path class="weg" d="M195 160 L248 248 L313 312 L400 335 L488 312 L552 248 L600 130 L640 160"/>
+      <circle class="flasche" cx="400" cy="160" r="50"/><circle class="deckel" cx="400" cy="160" r="19"/>
+      <use href="#lf-roboter" transform="translate(195 160) rotate(0)"/>
+      <use href="#lf-roboter" transform="translate(400 335) rotate(0)"/>
+      <use href="#lf-roboter" transform="translate(690 160) rotate(0)"/>
+      <path class="mass" d="M270 98V74H350V98"/><text class="wert" x="310" y="56">unter 8 cm</text>
+      <g class="nr"><circle cx="178" cy="160" r="21"/><text x="178" y="170">1</text></g>
+      <g class="nr"><circle cx="383" cy="335" r="21"/><text x="383" y="345">2</text></g>
+      <g class="nr"><circle cx="571" cy="206" r="21"/><text x="571" y="216">3</text></g>
+      <g class="nr"><circle cx="673" cy="160" r="21"/><text x="673" y="170">4</text></g>
+    </svg>
+  </div>
+  <div class="text">
+    <h2>Mein Schwerpunkt: Hindernisse umfahren</h2>
+    <ol class="schritte">
+      <li>Der Ultraschallsensor meldet dreimal hintereinander weniger als 8 cm Abstand. Der Roboter bremst und dreht nach rechts ab.</li>
+      <li>Er tastet sich um das Hindernis: hindrehen, Abstand messen, passend wieder wegdrehen, ein Stück vorfahren.</li>
+      <li>Das wiederholt er, bis die Infrarotsensoren die Linie sehen. Nach 30 Sekunden ohne Linie bleibt er stehen.</li>
+      <li>Auf der Linie dreht er sich zurück in Fahrtrichtung und folgt ihr weiter.</li>
+    </ol>
+  </div>
+  <ul class="medien paar">
+    <li><img src="bilder/line-follower-hindernis.webp" width="792" height="560" loading="lazy" alt="Roboter mit rotem Licht neben einer roten Trinkflasche, die auf der Linie steht">Rotes Licht: Hindernis erkannt, der Roboter weicht aus</li>
+    <li><img src="bilder/line-follower-start.webp" width="848" height="453" loading="lazy" alt="Roboter mit blauem Licht am Anfang einer aufgemalten Linie">Blaues Licht: kalibriert und bereit zum Start</li>
+  </ul>
+</section>

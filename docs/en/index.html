@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<!-- Automatisch erzeugt, nicht von Hand ändern. Siehe werkzeuge/bauen.mjs -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Janick Hoffmann</title>
+  <meta name="description" content="Projects, CV and contact details of Janick Hoffmann.">
+  <meta property="og:title" content="Janick Hoffmann">
+  <meta property="og:description" content="Projects, CV and contact details of Janick Hoffmann.">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://janick-hoffmann.github.io/en/">
+  <link rel="alternate" hreflang="de" href="https://janick-hoffmann.github.io/">
+  <link rel="alternate" hreflang="en" href="https://janick-hoffmann.github.io/en/">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../darstellung.js"></script>
+</head>
+<body>
+
+<a class="skip" href="#inhalt">Skip to content</a>
+
+<header class="field">
+  <div class="wrap">
+    <div class="leiste">
+      <nav aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Projects</a>
+        <a href="lebenslauf.html">CV</a>
+        <a href="fotos.html">Photos</a>
+        <a href="#kontakt">Contact</a>
+      </nav>
+      <div class="wahl">
+        <a href="../index.html" hreflang="de" lang="de">Deutsch</a>
+        <a href="index.html" hreflang="en" lang="en" aria-current="true">English</a>
+        <button type="button" id="darstellung" aria-label="Dark mode" title="Light or dark" hidden>
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <path class="mond" d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/>
+            <g class="sonne"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></g>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="intro start">
+      <div>
+        <h1>Janick Hoffmann</h1>
+        <p>I study Medical, Health and Sports Engineering at Management Center Innsbruck. This site shows my university projects and things I have designed in my free time.</p>
+      </div>
+      <img src="../bilder/portraet.webp" width="480" height="600" alt="Portrait of Janick Hoffmann">
+    </div>
+  </div>
+</header>
+
+<main id="inhalt">
+  <section class="wrap" id="projekte" aria-label="Projects">
+    <div class="filter" role="group" aria-label="Filter projects" hidden>
+      <button type="button" data-filter="" aria-pressed="true">All</button>
+      <button type="button" data-filter="studium" aria-pressed="false">University</button>
+      <button type="button" data-filter="privat" aria-pressed="false">Personal</button>
+    </div>
+    <ul class="kacheln">
+      <li data-bereich="studium"><a href="hangboard.html">
+        <span class="bild"><img src="../bilder/hangboard-vorne.webp" alt=""></span>
+        <h2>Smart hangboard</h2>
+        <p>Climbing board that measures weight and guides your workout</p>
+      </a></li>
+      <li data-bereich="studium"><a href="babytrage.html">
+        <span class="bild"><img src="../bilder/babytrage-vorne.webp" alt=""></span>
+        <h2>Modular baby carrier</h2>
+        <p>Carrier with interchangeable shoulder straps and its own buckle design</p>
+      </a></li>
+      <li data-bereich="studium"><a href="peristaltikpumpe.html">
+        <span class="bild"><img src="../bilder/modell-pumpe.webp" alt="" class="modellbild"></span>
+        <h2>Peristaltic pump</h2>
+        <p>Hose pump with 79 parts, designed in Inventor</p>
+      </a></li>
+      <li data-bereich="studium"><a href="snake.html">
+        <span class="bild"><img src="../bilder/snake-spiel.webp" alt="" loading="lazy"></span>
+        <h2>Snake</h2>
+        <p>The classic in JavaScript, playable right here</p>
+      </a></li>
+      <li data-bereich="studium"><a href="line-follower.html">
+        <span class="bild"><img src="../bilder/line-follower-vorne.webp" alt="" loading="lazy"></span>
+        <h2>Line Follower 3000</h2>
+        <p>Robot that follows a line and drives around obstacles</p>
+      </a></li>
+      <li data-bereich="studium"><a href="binge-journal.html">
+        <span class="bild"><img src="../bilder/binge-journal-liste.webp" alt="" loading="lazy"></span>
+        <h2>Binge Journal</h2>
+        <p>Web app for films and series with your own watchlists</p>
+      </a></li>
+      <li data-bereich="studium"><a href="nutrimate.html">
+        <span class="bild"><img src="../bilder/nutrimate-app.webp" alt="" loading="lazy"></span>
+        <h2>NutriMate</h2>
+        <p>Business idea for an AI nutrition coach</p>
+      </a></li>
+      <li data-bereich="studium"><a href="einsamkeit.html">
+        <span class="bild"><img src="../bilder/einsamkeit-app.webp" alt="" loading="lazy"></span>
+        <h2>App against loneliness at university</h2>
+        <p>Prototype that brings students together step by step</p>
+      </a></li>
+      <li data-bereich="privat"><a href="ukulelestaender.html">
+        <span class="bild"><img src="../bilder/modell-ukulelestaender.webp" alt="" loading="lazy" class="modellbild"></span>
+        <h2>Ukulele stand</h2>
+        <p>Designed by me and 3D printed</p>
+      </a></li>
+      <li data-bereich="privat"><a href="skiservice-halterung.html">
+        <span class="bild"><img src="../bilder/modell-skiservice.webp" alt="" loading="lazy" class="modellbild"></span>
+        <h2>Ski service clamp</h2>
+        <p>Holds a ski at the edge of a table while you service it</p>
+      </a></li>
+      <li data-bereich="privat"><a href="schluesselhaenger.html">
+        <span class="bild"><img src="../bilder/modell-schluesselhaenger.webp" alt="" loading="lazy" class="modellbild"></span>
+        <h2>Mountain key holder</h2>
+        <p>Mountain relief for the wall with room for three keys</p>
+      </a></li>
+    </ul>
+  </section>
+</main>
+
+<footer id="kontakt" class="field">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p><a class="mail" href="mailto:janick.hoffmann.email@gmail.com">janick.hoffmann.email@gmail.com</a></p>
+    <ul>
+      <li><a href="https://github.com/janick-hoffmann">GitHub</a></li>
+      <li>Innsbruck, Austria</li>
+    </ul>
+  </div>
+</footer>
+
+<script src="../kacheln.js" defer></script>
+</body>
+</html>
