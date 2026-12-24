@@ -4,6 +4,7 @@
   const fenster = document.getElementById('grossbild');
   const bild = fenster.querySelector('img');
   const text = fenster.querySelector('p');
+  const von = document.documentElement.lang === 'en' ? 'of' : 'von';
   let nr = 0;
 
   const vorladen = i => { new Image().src = links.at(i % links.length).href; };
@@ -18,7 +19,7 @@
     bild.style.backgroundImage = `url("${klein.currentSrc || klein.src}")`;
     bild.src = links[nr].href;
     bild.alt = klein.alt;
-    text.textContent = `${klein.alt} (${nr + 1} von ${links.length})`;
+    text.textContent = `${klein.alt} (${nr + 1} ${von} ${links.length})`;
     vorladen(nr + 1);
     vorladen(nr - 1);
   }

@@ -153,7 +153,7 @@
 
     leinwand.tabIndex = 0;
     leinwand.setAttribute('role', 'img');
-    leinwand.setAttribute('aria-label', `${feld.querySelector('img')?.alt ?? '3D-Modell'}. Mit den Pfeiltasten drehen.`);
+    leinwand.setAttribute('aria-label', `${feld.querySelector('img').alt}. ${document.documentElement.lang === 'en' ? 'Rotate with the arrow keys.' : 'Mit den Pfeiltasten drehen.'}`);
     feld.replaceChildren(leinwand);
     for (const el of feld.closest('section').querySelectorAll('[hidden]')) el.hidden = false;
 

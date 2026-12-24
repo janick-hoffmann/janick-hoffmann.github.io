@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<!-- Automatisch erzeugt aus index.html, nicht von Hand ändern. Siehe werkzeuge/englisch.mjs -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Janick Hoffmann</title>
+  <meta name="description" content="University projects, CV and contact details of Janick Hoffmann.">
+  <meta property="og:title" content="Janick Hoffmann">
+  <meta property="og:description" content="University projects, CV and contact details.">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://janick-hoffmann.github.io/en.html">
+  <link rel="alternate" hreflang="de" href="https://janick-hoffmann.github.io/">
+  <link rel="alternate" hreflang="en" href="https://janick-hoffmann.github.io/en.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="darstellung.js"></script>
+</head>
+<body>
+
+
+<a class="skip" href="#projekte">Skip to content</a>
+
+<header class="field">
+  <div class="wrap">
+    <div class="leiste">
+      <nav aria-label="Main navigation">
+        <a href="#projekte">Projects</a>
+        <a href="#lebenslauf">CV</a>
+        <a href="#fotos">Photos</a>
+        <a href="#kontakt">Contact</a>
+      </nav>
+      <div class="wahl">
+        <a href="index.html" hreflang="de" lang="de">Deutsch</a>
+        <a href="en.html" hreflang="en" lang="en" aria-current="true">English</a>
+        <button type="button" id="darstellung" aria-label="Dark mode" title="Light or dark" hidden>
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <path class="mond" d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/>
+            <g class="sonne"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></g>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="intro">
+      <h1>Janick Hoffmann</h1>
+      <p>I study Medical, Health and Sports Engineering at Management Center Innsbruck. This site shows my university projects, things I have designed in my free time, and my CV.</p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="projekte" class="wrap">
+    <h2>Projects</h2>
+
+
+    <article class="project">
+      <div class="preview photo"><img src="bilder/line-follower-vorne.webp" width="840" height="630" alt="Small round robot seen from the front: two ultrasonic sensors like eyes, with a battery holder on top"></div>
+      <div class="text">
+        <h3>Line Follower 3000</h3>
+        <p>A small robot that follows a black line, drives around obstacles and then finds its own way back to the line.</p>
+        <p>It is based on the AlphaBot2 robot kit with an Arduino Uno. Five infrared sensors on the underside detect the line, and a PID controller steers back harder the further the robot drifts off.</p>
+        <p class="links"><a href="projekte/line-follower-praesentation.pdf">Open presentation (PDF, 4.1&nbsp;MB)</a> <a href="https://github.com/janick-hoffmann/janick-hoffmann.github.io/blob/main/docs/projekte/line-follower.ino">View code (GitHub)</a></p>
+      </div>
+      <dl>
+        <div><dt>Course</dt><dd>Robotics</dd></div>
+        <div><dt>Semester</dt><dd>5th semester</dd></div>
+        <div><dt>Semester abroad</dt><dd>University of Eastern Finland, Kuopio</dd></div>
+        <div><dt>Type</dt><dd>Project in a team of four</dd></div>
+        <div><dt>My part</dt><dd>Programming the obstacle avoidance</dd></div>
+      </dl>
+
+      <section class="modell">
+        <div class="buehne">
+          <svg class="skizze" viewBox="0 0 800 430" role="img" aria-label="Sketch from above: the robot follows a line towards a bottle, turns right, drives around it in an arc and returns to the line">
+            <defs><g id="lf-roboter"><rect x="-26" y="-78" width="52" height="22" rx="6"/><rect x="-26" y="56" width="52" height="22" rx="6"/><circle class="platte" r="70"/><circle cx="50" cy="-17" r="11"/><circle cx="50" cy="17" r="11"/></g></defs>
+            <path class="linie" d="M0 160H800"/>
+            <path class="weg" d="M195 160 L248 248 L313 312 L400 335 L488 312 L552 248 L600 130 L640 160"/>
+            <circle class="flasche" cx="400" cy="160" r="50"/><circle class="deckel" cx="400" cy="160" r="19"/>
+            <use href="#lf-roboter" transform="translate(195 160) rotate(0)"/>
+            <use href="#lf-roboter" transform="translate(400 335) rotate(0)"/>
+            <use href="#lf-roboter" transform="translate(690 160) rotate(0)"/>
+            <path class="mass" d="M270 98V74H350V98"/><text class="wert" x="310" y="56">under 8 cm</text>
+            <g class="nr"><circle cx="178" cy="160" r="21"/><text x="178" y="170">1</text></g>
+            <g class="nr"><circle cx="383" cy="335" r="21"/><text x="383" y="345">2</text></g>
+            <g class="nr"><circle cx="571" cy="206" r="21"/><text x="571" y="216">3</text></g>
+            <g class="nr"><circle cx="673" cy="160" r="21"/><text x="673" y="170">4</text></g>
+          </svg>
+        </div>
+        <div class="text">
+          <h4>My focus: driving around obstacles</h4>
+          <ol class="schritte">
+            <li>The ultrasonic sensor reports a distance of less than 8 cm three times in a row. The robot brakes and turns right.</li>
+            <li>It feels its way around the obstacle: turn towards it, measure the distance, turn away again to match, move forward a little.</li>
+            <li>It repeats this until the infrared sensors see the line. After 30 seconds without a line, it stops.</li>
+            <li>Once on the line, it turns back to its original direction and carries on.</li>
+          </ol>
+        </div>
+        <ul class="medien paar">
+          <li><img src="bilder/line-follower-hindernis.webp" width="792" height="560" loading="lazy" alt="Robot with a red light next to a red drinking bottle standing on the line">Red light: obstacle detected, the robot drives around it</li>
+          <li><img src="bilder/line-follower-start.webp" width="848" height="453" loading="lazy" alt="Robot with a blue light at the start of a painted line">Blue light: calibrated and ready to start</li>
+        </ul>
+      </section>
+    </article>
+
+    <article class="project">
+      <div class="preview photo"><img src="bilder/einsamkeit-app.webp" width="840" height="630" loading="lazy" alt="Three screens of the app: notifications, home page and profile"></div>
+      <div class="text">
+        <h3>App against loneliness at university</h3>
+        <p>Many students feel lonely, especially when they start university. Our app idea begins with small personal tasks and gradually leads to meetups in small groups. The counselling service is also just a tap away.</p>
+        <p>We started with a stakeholder analysis and interviews with students. The result is a prototype built with React that you can click through in the browser. There is no server behind it, and all content is sample data.</p>
+        <p class="links"><a href="https://janick-hoffmann.github.io/DigitalPublicHealth/">Try the prototype</a></p>
+      </div>
+      <dl>
+        <div><dt>Course</dt><dd>Digital Public Health</dd></div>
+        <div><dt>Semester</dt><dd>5th semester</dd></div>
+        <div><dt>Semester abroad</dt><dd>University of Eastern Finland, Kuopio</dd></div>
+        <div><dt>Type</dt><dd>Project in a team of three</dd></div>
+        <div><dt>My part</dt><dd>Programming the prototype</dd></div>
+      </dl>
+      <ul class="gallery">
+        <li><img src="bilder/einsamkeit-start.webp" width="640" height="800" loading="lazy" alt="Home page with a greeting, a reminder and suggested activities">Home page with suggestions</li>
+        <li><img src="bilder/einsamkeit-erinnerungen.webp" width="640" height="800" loading="lazy" alt="List of reminders that can be marked as done">Small nudges for everyday life</li>
+        <li><img src="bilder/einsamkeit-treffen.webp" width="640" height="800" loading="lazy" alt="Form for creating a meetup with name, description, date and place">Create your own meetups</li>
+        <li><img src="bilder/einsamkeit-beratung.webp" width="640" height="800" loading="lazy" alt="Counselling page with an anonymous message field">Write to the counsellors anonymously</li>
+      </ul>
+    </article>
+
+    <article class="project">
+      <div class="preview photo"><img src="bilder/binge-journal-liste.webp" width="840" height="630" loading="lazy" alt="Binge Journal with film posters in the lists Watchlist and Already Watched"></div>
+      <div class="text">
+        <h3>Binge Journal</h3>
+        <p>A web app for anyone who wants to keep track of films and series: browse trends, search for titles, watch trailers and note what to watch next and what you have already seen.</p>
+        <p>It is built with React and Bootstrap and gets its data from the film database TMDB. Your lists are stored in the browser, so you don't need an account.</p>
+        <p class="links"><a href="https://janick-hoffmann.github.io/Binge-Journal/">Try the app</a></p>
+      </div>
+      <dl>
+        <div><dt>Course</dt><dd>Web Programming 1</dd></div>
+        <div><dt>Semester</dt><dd>5th semester</dd></div>
+        <div><dt>Semester abroad</dt><dd>University of Eastern Finland, Kuopio</dd></div>
+        <div><dt>Type</dt><dd>Final project, individual work</dd></div>
+      </dl>
+      <ul class="medien zwei">
+        <li><img src="bilder/binge-journal-suche.webp" width="1264" height="860" loading="lazy" alt="Search results for Toy Story as a grid of film posters">Search for films and series</li>
+        <li><img src="bilder/binge-journal-detail.webp" width="1264" height="860" loading="lazy" alt="Detail view of a film with poster, description, rating and trailer">Details with trailer and save function</li>
+      </ul>
+    </article>
+
+    <article class="project breit">
+      <div class="spielfeld"><iframe src="projekte/snake/index.html" title="Snake, playable" loading="lazy"></iframe></div>
+      <div class="text">
+        <h3>Snake</h3>
+        <p>The classic, playable right here: click the board to start, then steer with the arrow keys or by swiping on your phone. The snake speeds up every two points.</p>
+        <p>The task was about programming with an AI agent. It was allowed to guide me and give short code examples, but not to change any files. The code for drawing the board was provided, and I built the game logic in JavaScript step by step.</p>
+        <p class="links"><a href="projekte/snake/index.html">Open the game on its own page</a></p>
+      </div>
+      <dl>
+        <div><dt>Course</dt><dd>Web Programming 1</dd></div>
+        <div><dt>Semester</dt><dd>5th semester</dd></div>
+        <div><dt>Semester abroad</dt><dd>University of Eastern Finland, Kuopio</dd></div>
+        <div><dt>Type</dt><dd>Individual work</dd></div>
+      </dl>
+    </article>
+
+    <article class="project">
+      <div class="preview photo"><img src="bilder/babytrage-vorne.webp" width="700" height="810" loading="lazy" alt="Prototype of the baby carrier worn on the front: light linen with a blue star sewn on"></div>
+      <div class="text">
+        <h3>Modular baby carrier</h3>
+        <p>No baby carrier fits everyone. Twelve interviews with midwives, parents and babywearing experts made that clear. Our answer is a carrier with interchangeable shoulder straps, so that several people can share one.</p>
+        <p>Over four sprints we made a sewn prototype with two strap shapes, comfort tests, a risk analysis and a buckle of our own design.</p>
+        <p class="links"><a href="projekte/babytrage-praesentation.pdf">Open presentation (PDF, in German, 6.5&nbsp;MB)</a></p>
+      </div>
+      <dl>
+        <div><dt>Courses</dt><dd>Device Design and Ergonomics, Usability and User Experience</dd></div>
+        <div><dt>Semester</dt><dd>4th semester</dd></div>
+        <div><dt>Type</dt><dd>Group project</dd></div>
+        <div><dt>My part</dt><dd>Design of the buckle, requirements and testing, plus work in every phase</dd></div>
+      </dl>
+      <ul class="gallery">
+        <li><img src="bilder/babytrage-anpassen.webp" width="640" height="800" loading="lazy" alt="Pieces of yellow fabric held against a person's shoulder and stomach">Fitting the sewing pattern directly on the body</li>
+        <li><img src="bilder/babytrage-gurte.webp" width="640" height="800" loading="lazy" alt="A narrow white and a wide blue shoulder strap side by side">Two strap shapes: backpack strap and wide strap</li>
+        <li><img src="bilder/babytrage-seite.webp" width="560" height="700" loading="lazy" alt="Baby carrier from the side, filled with two dry bags">Trying it out with dry bags instead of a baby</li>
+        <li><img src="bilder/babytrage-ruecken.webp" width="640" height="800" loading="lazy" alt="Back view: the two different straps cross over">Both strap shapes compared directly</li>
+      </ul>
+
+      <section class="modell">
+        <div class="buehne">
+          <div class="modell-ansicht" data-modell="schnalle" data-farben="#7dbab6,#f29a6b,#ffffff,#2f8083" data-wege="-16,0,13,21">
+            <img src="bilder/schnalle-modell.webp" width="690" height="517" loading="lazy" alt="3D model of the buckle, taken apart into four pieces">
+          </div>
+          <div class="bedienung" hidden>
+            <button type="button" data-kipp="40">Back view</button>
+            <button type="button" data-kipp="-62" data-zerlegen="0">Window</button>
+            <label for="schnalle-zerlegen">Take apart</label>
+            <input type="range" id="schnalle-zerlegen" min="0" max="100" value="100" autocomplete="off">
+          </div>
+        </div>
+        <div class="text">
+          <h4>My focus: the buckle</h4>
+          <p>A buckle that isn't fully closed was one of the biggest risks in our analysis. That is why this one shows whether it is closed: the white pin only appears in the window once the buckle has clicked into place.</p>
+          <p>I designed it in Onshape and 3D printed three versions.</p>
+          <p hidden>Drag the model sideways to rotate it.</p>
+        </div>
+        <ul class="versionen">
+          <li><img src="bilder/schnalle-version-1.webp" width="820" height="728" loading="lazy" alt="White printed buckle, clipped together">Version 1</li>
+          <li><img src="bilder/schnalle-version-2.webp" width="820" height="687" loading="lazy" alt="Individual parts of the second, dark buckle">Version 2</li>
+          <li><img src="bilder/schnalle-version-3.webp" width="818" height="451" loading="lazy" alt="Closed buckle with the white pin visible in the window">Version 3, closed</li>
+        </ul>
+      </section>
+    </article>
+
+    <article class="project">
+      <div class="preview photo"><img src="bilder/hangboard-vorne.webp" width="840" height="630" loading="lazy" alt="Wooden hangboard with green LEDs and a small display, with a weight plate hanging from it"></div>
+      <div class="text">
+        <h3>Smart hangboard</h3>
+        <p>A training board for climbing that takes its own measurements: four load cells record the weight on the board, and LEDs show which holds come next.</p>
+        <p>It is controlled by an ESP32 with a display and a rotary knob. The board counts pull-ups, measures weight and time, and guides you through workouts that we put together in our own app and send over via Bluetooth.</p>
+        <p>The biggest challenge was the mechanics, because the torque of the board puts strain on the load cell mounts. Next time we would plan in linear guides and metal brackets.</p>
+        <p class="links"><a href="projekte/hangboard-praesentation.pdf">Open presentation (PDF, in German, 2.4&nbsp;MB)</a></p>
+      </div>
+      <dl>
+        <div><dt>Course</dt><dd>Programming Exercise 3</dd></div>
+        <div><dt>Semester</dt><dd>3rd semester</dd></div>
+        <div><dt>Type</dt><dd>Project in a team of three</dd></div>
+        <div><dt>My part</dt><dd>Mainly the load cell measurements and programming the board</dd></div>
+      </dl>
+      <ul class="gallery">
+        <li><img src="bilder/hangboard-steckbrett.webp" width="640" height="800" loading="lazy" alt="Breadboard with ESP32, display and load cell in front of the wired board">First setup on the breadboard</li>
+        <li><img src="bilder/hangboard-steuerung.webp" width="640" height="800" loading="lazy" alt="Soldered circuit board with ESP32, rotary knob and display on a workbench">Soldered controller with ESP32</li>
+        <li><img src="bilder/hangboard-rueckseite.webp" width="640" height="800" loading="lazy" alt="Back of the board with load cells, amplifiers, a speaker and lots of cables">Back with load cells and amplifiers</li>
+        <li><img src="bilder/hangboard-bedienung.webp" width="640" height="800" loading="lazy" alt="Display, switch and rotary knob to the left of the board">Controls right on the board</li>
+      </ul>
+      <ul class="medien">
+        <li><img src="bilder/hangboard-app.webp" width="1281" height="863" loading="lazy" alt="App with numbered holds and fields for repetitions, hang time and rest">Putting together workouts in the app</li>
+        <li><img src="bilder/hangboard-display.webp" width="900" height="705" loading="lazy" alt="Display with the menu items workouts, pull-ups, weight measurement, time measurement and settings">Main menu on the display</li>
+        <li><video src="videos/hangboard-leds.mp4" poster="bilder/hangboard-leds.webp" width="848" height="480" controls muted loop playsinline preload="none" aria-label="In the dark, the LEDs of the holds light up green one after another"></video>LED test in the dark (video, 13 seconds)</li>
+      </ul>
+    </article>
+
+    <article class="project">
+      <div class="preview photo"><img src="bilder/nutrimate-app.webp" width="840" height="630" loading="lazy" alt="Three app designs for NutriMate: calorie overview, glucose curve and chat with the AI coach"></div>
+      <div class="text">
+        <h3>NutriMate</h3>
+        <p>A business idea for an app that turns nutrition science into practical everyday tips. An AI coach combines data from glucose sensors and wearables with short notes about meals, without tedious calorie counting.</p>
+        <p>The pitch covers the problem and solution, the competition and a three-year financial plan.</p>
+        <p class="links"><a href="projekte/nutrimate-pitch.pdf">Open pitch (PDF, 3.5&nbsp;MB)</a></p>
+      </div>
+      <dl>
+        <div><dt>Course</dt><dd>AI Entrepreneurship</dd></div>
+        <div><dt>Semester</dt><dd>3rd semester</dd></div>
+        <div><dt>Type</dt><dd>Project in a team of two</dd></div>
+      </dl>
+    </article>
+
+    <article class="project">
+      <div class="preview photo"><img src="bilder/pumpe-skizze.webp" width="840" height="630" loading="lazy" alt="Hand sketch of the pump in two views with German labels for support roller, shaft, pump roller, hose and mounting bracket"></div>
+      <div class="text">
+        <h3>Peristaltic pump</h3>
+        <p>A hose pump, from the first hand sketch to the finished assembly in Autodesk Inventor. Rollers squeeze a hose and push the liquid along without it ever touching the mechanics.</p>
+        <p>It started with the calculations: to pump 5.5 litres per minute, the disc has to turn about 19.5 times per minute. Looking back, the pump is somewhat oversized, especially the shaft. I learned a lot about bearings and torque transmission.</p>
+      </div>
+      <dl>
+        <div><dt>Course</dt><dd>Mechanical Design and CAD</dd></div>
+        <div><dt>Semester</dt><dd>1st semester</dd></div>
+        <div><dt>Type</dt><dd>Final project, individual work</dd></div>
+        <div><dt>Dimensions</dt><dd>45 × 40 × 15 cm</dd></div>
+      </dl>
+
+      <section class="modell">
+        <div class="buehne">
+          <div class="modell-ansicht" data-modell="pumpe" data-farben="#7dbab6,#ffffff,#2f8083,#b9dcd9,#f29a6b,#ffffff,#2f8083,#ffffff" data-wege="-150,-80,-35,0,35,35,135,180" data-dreh="-150" data-kipp="24" data-zoom="0.93">
+            <img src="bilder/modell-pumpe.webp" width="800" height="600" loading="lazy" alt="3D model of the pump, taken apart into its assemblies">
+          </div>
+          <div class="bedienung" hidden>
+            <label for="pumpe-zerlegen">Take apart</label>
+            <input type="range" id="pumpe-zerlegen" min="0" max="100" value="100" autocomplete="off">
+          </div>
+        </div>
+        <div class="text">
+          <h4>79 parts, one assembly</h4>
+          <p>I designed the housing, lid, disc, shaft and rollers myself. The rest are standard parts such as ball bearings, screws and retaining rings.</p>
+          <p>Four pump rollers (orange) squeeze the hose, and the four waisted support rollers in between keep it centred.</p>
+          <p hidden>Drag the model sideways to rotate it.</p>
+        </div>
+      </section>
+    </article>
+
+  </section>
+
+  <section id="konstruktionen" class="wrap">
+    <h2>My own designs</h2>
+    <p class="vorspann">Personal projects, all designed in Onshape. <span hidden>You can rotate the models by dragging them sideways.</span></p>
+
+    <article class="project breit">
+      <div class="buehne"><div class="modell-ansicht" data-modell="ukulelestaender" data-farben="#7dbab6" data-wege="0" data-dreh="150" data-kipp="14" data-zoom="0.88"><img src="bilder/modell-ukulelestaender.webp" width="800" height="800" loading="lazy" alt="3D model of the ukulele stand"></div></div>
+      <div class="text">
+        <h3>Ukulele stand</h3>
+        <p>A stand for my ukulele, designed for 3D printing. A narrow frame supports it from behind, and two hooks hold the body at the front.</p>
+        <p>The cut-outs in the sides save material.</p>
+      </div>
+      <dl>
+        <div><dt>Design</dt><dd>Onshape, one part</dd></div>
+        <div><dt>Dimensions</dt><dd>18 × 17 × 22 cm</dd></div>
+      </dl>
+      <ul class="gallery">
+        <li><img src="bilder/staender-ukulele.webp" width="640" height="800" loading="lazy" alt="Green ukulele standing upright in a black stand">In use</li>
+        <li><img src="bilder/staender-haken.webp" width="640" height="800" loading="lazy" alt="Two black hooks holding the body of the ukulele">Two hooks hold the body</li>
+        <li><img src="bilder/staender-oben.webp" width="640" height="800" loading="lazy" alt="Empty black stand on a wooden floor, seen from above">The printed stand</li>
+        <li><img src="bilder/staender-schrift.webp" width="640" height="800" loading="lazy" alt="The word Ukulele engraved at the top of the stand">Lettering at the top</li>
+      </ul>
+    </article>
+
+    <article class="project breit">
+      <div class="buehne"><div class="modell-ansicht" data-modell="skiservice" data-farben="#7dbab6,#f29a6b" data-wege="0,0" data-dreh="-25" data-kipp="12" data-zoom="0.88"><img src="bilder/modell-skiservice.webp" width="800" height="800" loading="lazy" alt="3D model of the ski service clamp with its threaded spindle"></div></div>
+      <div class="text">
+        <h3>Ski service clamp</h3>
+        <p>A clamp that holds a ski in place while you service it. The threaded spindle fixes it to the edge of a table, and the ski sits in the slots at the top.</p>
+        <p>The lower block carries a small mountain motif.</p>
+      </div>
+      <dl>
+        <div><dt>Design</dt><dd>Onshape, two parts</dd></div>
+        <div><dt>Dimensions</dt><dd>31 × 12 × 4 cm</dd></div>
+      </dl>
+    </article>
+
+    <article class="project breit">
+      <div class="buehne"><div class="modell-ansicht" data-modell="schluesselhaenger" data-farben="#7dbab6,#f29a6b,#f29a6b,#f29a6b" data-wege="0,0,0,0" data-dreh="-22" data-kipp="-24" data-zoom="0.98"><img src="bilder/modell-schluesselhaenger.webp" width="800" height="800" loading="lazy" alt="3D model of the wall plate with a mountain relief and three wedges"></div></div>
+      <div class="text">
+        <h3>Mountain key holder</h3>
+        <p>A small wall plate with room for three keys, designed as a mountain relief.</p>
+        <p>Each key hangs from a wedge on a strap (the wedges are orange in the model). You drop the wedge into one of the openings from above. The opening narrows towards the bottom, so the wedge locks itself in place.</p>
+      </div>
+      <dl>
+        <div><dt>Design</dt><dd>Onshape, four parts</dd></div>
+        <div><dt>Dimensions</dt><dd>12 × 9 × 2 cm</dd></div>
+      </dl>
+    </article>
+  </section>
+
+  <section id="lebenslauf" class="tint">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <h2>CV</h2>
+          <p class="links"><a href="lebenslauf/lebenslauf-janick-hoffmann.pdf">German (PDF)</a> <a href="lebenslauf/cv-janick-hoffmann.pdf" hreflang="en">English (PDF)</a></p>
+        </div>
+        <img src="bilder/portraet.webp" width="480" height="600" loading="lazy" alt="Portrait of Janick Hoffmann">
+      </div>
+
+      <div class="cv">
+        <h3>Education</h3>
+        <ol>
+          <li>
+            <p class="when">10/2024 – 08/2027</p>
+            <div><h4>Bachelor's degree in Medical, Health and Sports Engineering</h4><p>Management Center Innsbruck, Austria. Current average: 1.0 (best grade). Programming, motion analysis, performance testing, anatomy</p></div>
+          </li>
+          <li>
+            <p class="when">09/2026 – 12/2026</p>
+            <div><h4>Semester abroad</h4><p>University of Eastern Finland, Kuopio, Finland. Grade average: 5 out of 5 (highest grade). Web programming, robotics, microscopy, digital public health, MATLAB</p></div>
+          </li>
+          <li>
+            <p class="when">08/2013 – 06/2022</p>
+            <div><h4>Abitur (German school-leaving exam)</h4><p>Grotefend-Gymnasium, Hann. Münden, Germany. Grade: 1.0 (best grade)</p></div>
+          </li>
+          <li>
+            <p class="when">08/2019 – 01/2020</p>
+            <div><h4>School stay abroad</h4><p>Revelstoke Secondary School, Canada</p></div>
+          </li>
+        </ol>
+      </div>
+
+      <div class="cv">
+        <h3>Work experience</h3>
+        <ol>
+          <li>
+            <p class="when">08/2023 – 08/2024</p>
+            <div><h4>Federal Volunteer Service</h4><p>Geschwister-Scholl-Gesamtschule, Germany</p></div>
+          </li>
+          <li>
+            <p class="when">11/2022 – 05/2023</p>
+            <div><h4>Cook</h4><p>The Roaring Rolle Inc., Canada</p></div>
+          </li>
+          <li>
+            <p class="when">08/2022 – 10/2022</p>
+            <div><h4>Production work</h4><p>Kappa Optronics GmbH, Germany</p></div>
+          </li>
+          <li>
+            <p class="when">since 2020, during holidays</p>
+            <div><h4>Mountain bike guide</h4><p>Germany</p></div>
+          </li>
+          <li>
+            <p class="when">since 2018, during holidays</p>
+            <div><h4>Youth ski instructor</h4><p>Sports e.V., Austria and Switzerland</p></div>
+          </li>
+        </ol>
+      </div>
+
+      <div class="cv">
+        <h3>Skills</h3>
+        <ol>
+          <li>
+            <p class="when">CAD</p>
+            <div><p>Onshape (proficient), Inventor (basic knowledge)</p></div>
+          </li>
+          <li>
+            <p class="when">IT</p>
+            <div><p>Python and MS Office (advanced), GitHub and LaTeX (proficient), MATLAB (working knowledge)</p></div>
+          </li>
+          <li>
+            <p class="when">Languages</p>
+            <div><p>German (native speaker), English (C1), Spanish (A1), Latin (basic certificate, Kleines Latinum)</p></div>
+          </li>
+        </ol>
+      </div>
+
+      <div class="cv">
+        <h3>Interests</h3>
+        <ol>
+          <li>
+            <p class="when">Sports</p>
+            <div><p>Skiing, mountain biking, climbing, spikeball</p></div>
+          </li>
+          <li>
+            <p class="when">Hobbies</p>
+            <div><p>Meeting friends, board games, ukulele and guitar</p></div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="fotos" class="wrap">
+    <h2>Photos</h2>
+    <ul class="fotos">
+      <li style="--v: 1.778"><a href="bilder/fotos/winterwald-gross.webp"><img src="bilder/fotos/winterwald.webp" width="1280" height="720" loading="lazy" alt="Dusk over a snowy forest, Finland"></a></li>
+      <li style="--v: 0.750"><a href="bilder/fotos/sprung-gross.webp"><img src="bilder/fotos/sprung.webp" width="540" height="720" loading="lazy" alt="Mountain bike jump"></a></li>
+      <li style="--v: 0.750"><a href="bilder/fotos/ueber-den-wolken-gross.webp"><img src="bilder/fotos/ueber-den-wolken.webp" width="540" height="720" loading="lazy" alt="In the snow above the clouds"></a></li>
+      <li style="--v: 1.000"><a href="bilder/fotos/inseln-gross.webp"><img src="bilder/fotos/inseln.webp" width="720" height="720" loading="lazy" alt="View over islands and the sea, Lofoten"></a></li>
+      <li style="--v: 1.000"><a href="bilder/fotos/downhill-gross.webp"><img src="bilder/fotos/downhill.webp" width="720" height="720" loading="lazy" alt="Mountain biking in front of glaciers"></a></li>
+      <li style="--v: 0.750"><a href="bilder/fotos/einbeinig-gross.webp"><img src="bilder/fotos/einbeinig.webp" width="540" height="720" loading="lazy" alt="On one leg down the slope"></a></li>
+      <li style="--v: 0.562"><a href="bilder/fotos/felsplateau-gross.webp"><img src="bilder/fotos/felsplateau.webp" width="405" height="720" loading="lazy" alt="High above the water, Squamish in Canada"></a></li>
+      <li style="--v: 1.333"><a href="bilder/fotos/roter-sand-gross.webp"><img src="bilder/fotos/roter-sand.webp" width="960" height="720" loading="lazy" alt="Sunset on red sand, Kalahari"></a></li>
+      <li style="--v: 1.000"><a href="bilder/fotos/skitour-gross.webp"><img src="bilder/fotos/skitour.webp" width="582" height="582" loading="lazy" alt="Ski touring in the fog"></a></li>
+      <li style="--v: 0.750"><a href="bilder/fotos/wandern-gross.webp"><img src="bilder/fotos/wandern.webp" width="540" height="720" loading="lazy" alt="Hiking in the mountains"></a></li>
+      <li style="--v: 1.000"><a href="bilder/fotos/schneegesicht-gross.webp"><img src="bilder/fotos/schneegesicht.webp" width="720" height="720" loading="lazy" alt="A face full of snow"></a></li>
+      <li style="--v: 0.750"><a href="bilder/fotos/bouldern-gross.webp"><img src="bilder/fotos/bouldern.webp" width="540" height="720" loading="lazy" alt="Climbing an overhang"></a></li>
+      <li style="--v: 0.750"><a href="bilder/fotos/stahlfigur-gross.webp"><img src="bilder/fotos/stahlfigur.webp" width="540" height="720" loading="lazy" alt="Thumbs up next to a steel figure"></a></li>
+      <li style="--v: 0.562"><a href="bilder/fotos/altstadt-gross.webp"><img src="bilder/fotos/altstadt.webp" width="405" height="720" loading="lazy" alt="In the old town of Tallinn"></a></li>
+      <li style="--v: 1.000"><a href="bilder/fotos/wassertal-gross.webp"><img src="bilder/fotos/wassertal.webp" width="720" height="720" loading="lazy" alt="At the start of the “Wassertal” trail"></a></li>
+      <li style="--v: 0.750"><a href="bilder/fotos/lauf-gross.webp"><img src="bilder/fotos/lauf.webp" width="540" height="720" loading="lazy" alt="Running a race"></a></li>
+      <li style="--v: 0.750"><a href="bilder/fotos/bumerang-gross.webp"><img src="bilder/fotos/bumerang.webp" width="540" height="720" loading="lazy" alt="Throwing a boomerang"></a></li>
+      <li style="--v: 0.562"><a href="bilder/fotos/sichern-gross.webp"><img src="bilder/fotos/sichern.webp" width="405" height="720" loading="lazy" alt="Belaying at the crag"></a></li>
+      <li style="--v: 0.562"><a href="bilder/fotos/sagrada-familia-gross.webp"><img src="bilder/fotos/sagrada-familia.webp" width="405" height="720" loading="lazy" alt="In front of the Sagrada Família in Barcelona"></a></li>
+    </ul>
+  </section>
+
+  <dialog id="grossbild" aria-label="Large photo">
+    <img src="data:," alt="">
+    <p aria-live="polite"></p>
+    <div>
+      <button type="button" data-schritt="-1">Previous</button>
+      <button type="button" data-schritt="1">Next</button>
+      <button type="button">Close</button>
+    </div>
+  </dialog>
+</main>
+
+<footer id="kontakt" class="field">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p><a class="mail" href="mailto:janick.hoffmann.email@gmail.com">janick.hoffmann.email@gmail.com</a></p>
+    <ul>
+      <li><a href="https://github.com/janick-hoffmann">GitHub</a></li>
+      <li>Innsbruck, Austria</li>
+    </ul>
+  </div>
+</footer>
+
+<script src="modelle/ansicht.js" defer></script>
+<script src="fotos.js" defer></script>
+</body>
+</html>

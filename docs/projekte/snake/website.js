@@ -6,6 +6,13 @@
 
     document.documentElement.classList.toggle("eingebettet", window.self !== window.top);
 
+    // Hell oder dunkel wie auf der Hauptseite (dort in darstellung.js gewählt)
+    const farben = () => {
+        try { document.documentElement.style.colorScheme = localStorage.getItem("darstellung") ?? ""; } catch { /* Speicher gesperrt */ }
+    };
+    farben();
+    window.addEventListener("storage", farben);
+
     // Pfeiltasten und Leertaste sollen die Seite nicht scrollen
     window.addEventListener("keydown", (event) => {
         if (event.key === " " || event.key.startsWith("Arrow")) event.preventDefault();
