@@ -47,12 +47,61 @@
     -->
 
     <article class="project">
-      <div class="preview photo"><img src="bilder/babytrage-vorne.webp" width="700" height="810" alt="Prototyp der Babytrage von vorne getragen: helles Leinen mit aufgenähtem blauem Stern"></div>
+      <div class="preview photo"><img src="bilder/line-follower-vorne.webp" width="840" height="630" alt="Kleiner runder Roboter von vorne: zwei Ultraschallsensoren wie Augen, obenauf ein Batteriefach"></div>
+      <div class="text">
+        <h3>Line Follower 3000</h3>
+        <p>Ein kleiner Roboter, der einer schwarzen Linie folgt, Hindernisse umfährt und danach von selbst auf die Linie zurückfindet.</p>
+        <p>Grundlage ist das Roboter-Kit AlphaBot2 mit einem Arduino Uno. Fünf Infrarotsensoren an der Unterseite erkennen die Linie, und ein PID-Regler lenkt umso stärker gegen, je weiter der Roboter abdriftet.</p>
+        <p class="links"><a href="projekte/line-follower-praesentation.pdf">Präsentation öffnen (PDF, Englisch, 4,1&nbsp;MB)</a> <a href="https://github.com/janick-hoffmann/janick-hoffmann.github.io/blob/main/docs/projekte/line-follower.ino">Programm ansehen (GitHub)</a></p>
+      </div>
+      <dl>
+        <div><dt>Modul</dt><dd>Robotics</dd></div>
+        <div><dt>Zeitraum</dt><dd>5. Semester</dd></div>
+        <div><dt>Auslandssemester</dt><dd>University of Eastern Finland, Kuopio</dd></div>
+        <div><dt>Art</dt><dd>Projekt zu viert</dd></div>
+        <div><dt>Mein Anteil</dt><dd>Programmierung der Hindernis&shy;umfahrung</dd></div>
+      </dl>
+
+      <section class="modell">
+        <div class="buehne">
+          <svg class="skizze" viewBox="0 0 800 430" role="img" aria-label="Skizze von oben: Der Roboter fährt auf einer Linie auf eine Flasche zu, weicht nach rechts aus, fährt im Bogen um sie herum und kehrt auf die Linie zurück">
+            <defs><g id="lf-roboter"><rect x="-26" y="-78" width="52" height="22" rx="6"/><rect x="-26" y="56" width="52" height="22" rx="6"/><circle class="platte" r="70"/><circle cx="50" cy="-17" r="11"/><circle cx="50" cy="17" r="11"/></g></defs>
+            <path class="linie" d="M0 160H800"/>
+            <path class="weg" d="M195 160 L248 248 L313 312 L400 335 L488 312 L552 248 L600 130 L640 160"/>
+            <circle class="flasche" cx="400" cy="160" r="50"/><circle class="deckel" cx="400" cy="160" r="19"/>
+            <use href="#lf-roboter" transform="translate(195 160) rotate(0)"/>
+            <use href="#lf-roboter" transform="translate(400 335) rotate(0)"/>
+            <use href="#lf-roboter" transform="translate(690 160) rotate(0)"/>
+            <path class="mass" d="M270 98V74H350V98"/><text class="wert" x="310" y="56">unter 8 cm</text>
+            <g class="nr"><circle cx="178" cy="160" r="21"/><text x="178" y="170">1</text></g>
+            <g class="nr"><circle cx="383" cy="335" r="21"/><text x="383" y="345">2</text></g>
+            <g class="nr"><circle cx="571" cy="206" r="21"/><text x="571" y="216">3</text></g>
+            <g class="nr"><circle cx="673" cy="160" r="21"/><text x="673" y="170">4</text></g>
+          </svg>
+        </div>
+        <div class="text">
+          <h4>Mein Schwerpunkt: Hindernisse umfahren</h4>
+          <ol class="schritte">
+            <li>Der Ultraschallsensor meldet dreimal hintereinander weniger als 8 cm Abstand. Der Roboter bremst und dreht nach rechts ab.</li>
+            <li>Er tastet sich um das Hindernis: hindrehen, Abstand messen, passend wieder wegdrehen, ein Stück vorfahren.</li>
+            <li>Das wiederholt er, bis die Infrarotsensoren die Linie sehen. Nach 30 Sekunden ohne Linie bleibt er stehen.</li>
+            <li>Auf der Linie dreht er sich zurück in Fahrtrichtung und folgt ihr weiter.</li>
+          </ol>
+        </div>
+        <ul class="medien paar">
+          <li><img src="bilder/line-follower-hindernis.webp" width="792" height="560" loading="lazy" alt="Roboter mit rotem Licht neben einer roten Trinkflasche, die auf der Linie steht">Rotes Licht: Hindernis erkannt, der Roboter weicht aus</li>
+          <li><img src="bilder/line-follower-start.webp" width="848" height="453" loading="lazy" alt="Roboter mit blauem Licht am Anfang einer aufgemalten Linie">Blaues Licht: kalibriert und bereit zum Start</li>
+        </ul>
+      </section>
+    </article>
+
+    <article class="project">
+      <div class="preview photo"><img src="bilder/babytrage-vorne.webp" width="700" height="810" loading="lazy" alt="Prototyp der Babytrage von vorne getragen: helles Leinen mit aufgenähtem blauem Stern"></div>
       <div class="text">
         <h3>Modulare Babytrage</h3>
         <p>Es gibt keine Babytrage, die jeder Person passt. Das zeigten zwölf Interviews mit Hebammen, Eltern und Trageexpert:innen. Unsere Antwort ist ein Tragesystem mit austauschbaren Schultergurten, damit sich mehrere Personen eine Trage teilen können.</p>
         <p>In vier Sprints entstanden ein genähter Prototyp mit zwei Gurtformen, Komforttests, eine Risikoanalyse und eine eigens entwickelte Schnalle.</p>
-        <p class="links"><a href="projekte/babytrage-praesentation.pdf">Präsentation öffnen (PDF, 6,5 MB)</a></p>
+        <p class="links"><a href="projekte/babytrage-praesentation.pdf">Präsentation öffnen (PDF, 6,5&nbsp;MB)</a></p>
       </div>
       <dl>
         <div><dt>Module</dt><dd>Gerätedesign und Ergonomie, Usability und User Experience</dd></div>
@@ -98,19 +147,21 @@
       <div class="preview photo"><img src="bilder/hangboard-vorne.webp" width="840" height="630" loading="lazy" alt="Hangboard aus Holz mit grün leuchtenden LEDs und kleinem Display, daran hängt eine Gewichtsscheibe"></div>
       <div class="text">
         <h3>Smartes Hangboard</h3>
-        <p>Ein Trainingsboard fürs Klettern, das mitmisst: Vier Messzellen erfassen das Gewicht am Board, und LEDs zeigen, welche Griffe an der Reihe sind.</p>
+        <p>Ein Trainingsboard fürs Klettern, das mitmisst: Vier Wägezellen erfassen das Gewicht am Board, und LEDs zeigen, welche Griffe an der Reihe sind.</p>
         <p>Gesteuert wird es von einem ESP32 mit Display und Drehknopf. Das Board zählt Klimmzüge, misst Gewicht und Zeit und führt durch Trainings, die wir in einer eigenen App zusammenstellen und per Bluetooth übertragen.</p>
-        <p>Die größte Hürde war die Mechanik, denn das Drehmoment des Boards belastet die Halterungen der Messzellen. Beim nächsten Mal würden wir Linearführungen und Metallwinkel einplanen.</p>
-        <p class="links"><a href="projekte/hangboard-praesentation.pdf">Präsentation öffnen (PDF, 2,4 MB)</a></p>
+        <p>Die größte Hürde war die Mechanik, denn das Drehmoment des Boards belastet die Halterungen der Wägezellen. Beim nächsten Mal würden wir Linearführungen und Metallwinkel einplanen.</p>
+        <p class="links"><a href="projekte/hangboard-praesentation.pdf">Präsentation öffnen (PDF, 2,4&nbsp;MB)</a></p>
       </div>
       <dl>
         <div><dt>Modul</dt><dd>Programmierübung 3</dd></div>
+        <div><dt>Zeitraum</dt><dd>3. Semester</dd></div>
         <div><dt>Art</dt><dd>Projekt zu dritt</dd></div>
+        <div><dt>Mein Anteil</dt><dd>Vor allem die Messung mit den Wägezellen und die Programmierung des Boards</dd></div>
       </dl>
       <ul class="gallery">
-        <li><img src="bilder/hangboard-steckbrett.webp" width="640" height="800" loading="lazy" alt="Steckbrett mit ESP32, Display und Messzelle vor dem verkabelten Board">Erster Aufbau auf dem Steckbrett</li>
+        <li><img src="bilder/hangboard-steckbrett.webp" width="640" height="800" loading="lazy" alt="Steckbrett mit ESP32, Display und Wägezelle vor dem verkabelten Board">Erster Aufbau auf dem Steckbrett</li>
         <li><img src="bilder/hangboard-steuerung.webp" width="640" height="800" loading="lazy" alt="Gelötete Platine mit ESP32, Drehknopf und Display auf einer Werkbank">Gelötete Steuerung mit ESP32</li>
-        <li><img src="bilder/hangboard-rueckseite.webp" width="640" height="800" loading="lazy" alt="Rückseite des Boards mit Messzellen, Verstärkern, Lautsprecher und vielen Kabeln">Rückseite mit Messzellen und Verstärkern</li>
+        <li><img src="bilder/hangboard-rueckseite.webp" width="640" height="800" loading="lazy" alt="Rückseite des Boards mit Wägezellen, Verstärkern, Lautsprecher und vielen Kabeln">Rückseite mit Wägezellen und Verstärkern</li>
         <li><img src="bilder/hangboard-bedienung.webp" width="640" height="800" loading="lazy" alt="Display, Schalter und Drehknopf links neben dem Board">Bedienung direkt am Board</li>
       </ul>
       <ul class="medien">
@@ -126,7 +177,7 @@
         <h3>NutriMate</h3>
         <p>Geschäftsidee für eine App, die Ernährungswissen in alltagstaugliche Tipps übersetzt. Ein KI-Coach verbindet dafür Daten von Glukosesensoren und Wearables mit kurzen Angaben zum Essen, ganz ohne aufwendiges Kalorienzählen.</p>
         <p>Der Pitch führt von Problem und Lösung über den Wettbewerb bis zum Finanzplan für drei Jahre.</p>
-        <p class="links"><a href="projekte/nutrimate-pitch.pdf">Pitch öffnen (PDF, Englisch, 3,5 MB)</a></p>
+        <p class="links"><a href="projekte/nutrimate-pitch.pdf">Pitch öffnen (PDF, Englisch, 3,5&nbsp;MB)</a></p>
       </div>
       <dl>
         <div><dt>Modul</dt><dd>AI Entrepreneurship</dd></div>
