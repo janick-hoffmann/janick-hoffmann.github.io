@@ -173,7 +173,7 @@ footer > .wrap { padding-block: clamp(48px, 7vw, 88px); }
 footer ul { display: flex; flex-wrap: wrap; gap: 8px 32px; margin-top: 28px; }
 
 /* Fotos: Reihen mit gleicher Höhe. --v ist das Seitenverhältnis des Bildes, --h die Mindesthöhe einer Reihe im Verhältnis zur Rasterbreite */
-.fotos { --h: 25.7cqw; container-type: inline-size; display: flex; flex-wrap: wrap; gap: 12px; }
+.fotos { --h: 33cqw; container-type: inline-size; display: flex; flex-wrap: wrap; gap: 12px; }
 .fotos li { flex: var(--v) 1 calc(var(--v) * var(--h)); }
 .fotos a { display: block; overflow: hidden; }
 .fotos img { width: 100%; height: auto; transition: transform 0.4s ease-out; }
@@ -190,7 +190,7 @@ html:has(#grossbild[open]) { overflow: hidden; }
 @media (max-width: 960px) {
   .kacheln { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .cv, .modell { grid-template-columns: minmax(0, 1fr); }
-  .fotos { --h: 31cqw; gap: 8px; }
+  .fotos { gap: 8px; }
 }
 
 @media (max-width: 720px) {

@@ -20,6 +20,10 @@ const kachel = (p, i) => `
         <p>${p.kurz}</p>
       </a></li>`;
 
+// Trennt den ersten Absatz (für den farbigen Kopf) vom Rest der Seite
+const inhalt = name => lesen(`inhalt/${name}.html`).match(/^<p class="einleitung">(.*?)<\/p>\n([\s\S]*)$/).slice(1);
+const [freizeitEinleitung, freizeit] = inhalt('fotos');
+
 const seiten = [
   {
     name: 'index', beschreibung: 'Projekte, Lebenslauf und Kontakt von Janick Hoffmann.', skripte: ['kacheln.js'],
@@ -43,7 +47,7 @@ const seiten = [
   </section>`,
   },
   ...projekte.map((p, i) => {
-    const [, einleitung, rest] = lesen(`inhalt/${p.name}.html`).match(/^<p class="einleitung">(.*?)<\/p>\n([\s\S]*)$/);
+    const [einleitung, rest] = inhalt(p.name);
     const nachbar = (q, text, klasse) => q ? `
         <a class="${klasse}" href="${q.name}.html"><span>${text}</span> <strong>${q.titel}</strong></a>` : '';
     return {
@@ -81,21 +85,22 @@ ${einruecken(lesen('inhalt/lebenslauf.html'), 4)}
   </div>`,
   },
   {
-    name: 'fotos', titel: 'Fotos', beschreibung: 'Fotos von Janick Hoffmann.', skripte: ['fotos.js'],
+    name: 'fotos', titel: 'Abseits vom Studium', beschreibung: 'Was Janick Hoffmann neben dem Studium macht: Ski, Mountainbike und Klettern.', skripte: ['fotos.js'],
     kopf: `
     <div class="intro">
-      <h1>Fotos</h1>
+      <h1>Abseits vom Studium</h1>
+      <p>${freizeitEinleitung}</p>
     </div>`,
     inhalt: `
   <div class="wrap fotoseite">
-${einruecken(lesen('inhalt/fotos.html'), 4)}
+${einruecken(freizeit, 4)}
   </div>`,
   },
 ];
 
 /* ---------- Rahmen ---------- */
 
-const menue = [['index', 'Projekte'], ['lebenslauf', 'Lebenslauf'], ['fotos', 'Fotos']];
+const menue = [['index', 'Projekte'], ['lebenslauf', 'Lebenslauf'], ['fotos', 'Freizeit']];
 const datei = (name, en) => (en ? 'en/' : '') + name + '.html';
 const adresse = (name, en) => ADRESSE + datei(name, en).replace(/index\.html$/, '');
 
